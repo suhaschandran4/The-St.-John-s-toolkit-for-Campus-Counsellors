@@ -1,0 +1,22 @@
+{
+ "name": "Campus Care Connect: St. John's Toolkit for Student Counsellors",
+ "short_name": "Campus Care",
+ "description": "A reference for student counsellors in colleges, universities and coaching centres: crisis protocols, topic summaries, assessment, approaches, the law, measures, templates, handouts, and the Campus Care Connect handbook. Department of Psychiatry, St. John's Medical College, Bengaluru.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFF6EF",
+ "theme_color": "#2F3714",
+ "icons": [
+  {
+   "src": "img/icon192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
