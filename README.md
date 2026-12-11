@@ -2,7 +2,7 @@
 
 A website for student counsellors in colleges, universities and coaching centres, made by the Department of Psychiatry, St. John's Medical College, Bengaluru. It goes with the Campus Care Connect handbook, which is included here as a PDF.
 
-It is a set of plain files. It needs no server, database or account, and nothing a user types leaves their device.
+It is a set of plain files. It needs no server, database or account, and it doesn't send what a user types to any server. Like any web host, GitHub Pages keeps routine records of visits, such as IP addresses.
 
 ## Put it on GitHub Pages
 
