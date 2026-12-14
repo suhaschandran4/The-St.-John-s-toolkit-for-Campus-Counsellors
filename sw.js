@@ -1,6 +1,8 @@
 /* Offline copy for Campus Care Connect. Pages come from the network first, so updated numbers and protocols arrive
-   whenever you're online; the saved copy is used only offline. Only this toolkit's own caches (ccc-...) are ever removed. */
-var V = 'ccc-26d9365bdb';
+   whenever you're online; the saved copy is used only offline. Caches are named after this copy's web address, so two
+   copies on one site never touch each other, and only this copy's own older caches are removed. */
+var NS = 'ccc-' + new URL(self.registration.scope).pathname + '-';
+var V = NS + 'c8c4304311';
 var FILES = [
  "./",
  "index.html",
@@ -14,11 +16,19 @@ var FILES = [
  "fonts/sourcesans.woff2",
  "fonts/sourcesansitalic.woff2"
 ];
+var PDFS = ["Campus%20Care%20Connect%20Handbook.pdf", "Campus%20Care%20Connect%20Working%20Forms.pdf"];
+function put(e, req, res) { e.waitUntil(caches.open(V).then(function (c) { return c.put(req, res); }).catch(function () {})); }
+function hit(req) { return caches.open(V).then(function (c) { return c.match(req, { ignoreSearch: true }); }); }
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(V).then(function (c) { return Promise.all(FILES.map(function (f) { return c.add(f).catch(function () {}); })); }).then(function () { return self.skipWaiting(); }));
 });
 self.addEventListener('activate', function (e) {
-  e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf('ccc-') === 0 && k !== V; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
+  e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return (k.indexOf(NS) === 0 && k !== V) || /^ccc-[0-9a-f]{10}$/.test(k); }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
+});
+self.addEventListener('message', function (e) {
+  var port = e.ports && e.ports[0];
+  if (!e.data || e.data.type !== 'save-pdfs') return;
+  e.waitUntil(caches.open(V).then(function (c) { return c.addAll(PDFS); }).then(function () { if (port) port.postMessage({ ok: true }); }, function () { if (port) port.postMessage({ ok: false }); }));
 });
 self.addEventListener('fetch', function (e) {
   var r = e.request;
@@ -27,14 +37,14 @@ self.addEventListener('fetch', function (e) {
   if (u.origin !== self.location.origin) return;
   if (r.mode === 'navigate' || /\/(index\.html)?$/.test(u.pathname)) {
     e.respondWith(fetch(r).then(function (res) {
-      if (res.status === 200) { var cp = res.clone(); caches.open(V).then(function (c) { c.put('./', cp); }); }
+      if (res.status === 200) put(e, './', res.clone());
       return res;
-    }).catch(function () { return caches.match('./').then(function (hit) { return hit || caches.match(r, { ignoreSearch: true }); }); }));
+    }).catch(function () { return hit('./').then(function (h) { return h || hit(r); }); }));
     return;
   }
-  e.respondWith(caches.match(r, { ignoreSearch: true }).then(function (hit) {
-    return hit || fetch(r).then(function (res) {
-      if (res.status === 200 && !/sw\.js$/.test(u.pathname)) { var cp = res.clone(); caches.open(V).then(function (c) { c.put(r, cp); }); }
+  e.respondWith(hit(r).then(function (h) {
+    return h || fetch(r).then(function (res) {
+      if (res.status === 200 && !/sw\.js$/.test(u.pathname)) put(e, r, res.clone());
       return res;
     });
   }));
