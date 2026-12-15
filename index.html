@@ -846,6 +846,83 @@ fieldset.card legend + *{clear:both}
 .fc-grid .f,.fc-after .f,.mat-fields .f{grid-column:auto}
 .fl-review h2,#lrevh{scroll-margin-top:96px}
 
+/* 1.10: ethics hub, the Two chairs page, the campus counsellor card */
+.contents.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:700px){.contents.two{grid-template-columns:minmax(0,1fr)}}
+.basisline{margin-top:10px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.btag{display:inline-block;font-family:var(--head);font-weight:700;font-size:.72rem;letter-spacing:.04em;padding:3px 9px;border-radius:999px;background:var(--sage);color:var(--olive-d);white-space:nowrap}
+.btag.b-law{background:var(--peach);color:var(--terra-d)}
+.btag.b-judgement{background:var(--surface);border:1px solid var(--line2);color:var(--ink2)}
+.filmbox{margin:6px 0 0}
+.filmbox video{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r);background:#FFF6EF;border:1px solid var(--line)}
+.filmbox figcaption{margin-top:6px}
+.cardgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media (max-width:900px){.cardgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fcard{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+.fcard img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.fcard:hover img{border-color:var(--olive-l)}
+.fcard span{display:flex;gap:6px;align-items:flex-start;line-height:1.3}
+.fcard svg.i{flex:none;width:16px;height:16px;margin-top:2px;color:var(--olive)}
+dl.transcript{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 10px;margin:14px 0 0}
+dl.transcript dt{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem;padding-top:2px}
+dl.transcript dd{margin:0}
+dl.transcript dd.scene{font-style:italic;color:var(--muted);font-size:.93rem}
+.kwork{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:900px){.kwork{grid-template-columns:minmax(0,1fr)}}
+.kprev{position:sticky;top:84px}
+@media (max-width:900px){.kprev{position:static}}
+.kcard{background:#FFF6EF;color:#2F3714;border:1px solid #E4CFB3;border-radius:14px;padding:1.2em 1.3em;font-size:15px;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.kcard p{margin:0}
+.kcard .ktop{display:flex;align-items:center;gap:.7em;margin-bottom:.7em}
+.kcard .ktop svg{width:4.4em;height:auto;flex:none}
+.kcard .kicker{color:#A63D24;font-size:.7em}
+.kcard .kh{font-family:var(--speech);font-style:italic;font-weight:500;font-size:1.45em;line-height:1.2;color:#2F3714;margin-bottom:.7em}
+.kcard .kinst{font-family:var(--head);font-weight:800;font-size:1em;color:#2F3714}
+.kcard .ksvc{margin-bottom:.5em;color:#505E21}
+.kcard .krow{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:.5em;padding:.3em 0;border-top:1px solid #EBDFD1}
+.kcard .kl{font-family:var(--head);font-weight:700;font-size:.74em;letter-spacing:.05em;text-transform:uppercase;color:#7E2A16;padding-top:.2em}
+.kcard .kpriv{margin-top:.7em;font-size:.92em;padding-top:.5em;border-top:1px solid #EBDFD1}
+.kcard .kafter{margin-top:.3em;font-weight:700;color:#A63D24;font-size:.92em}
+.kcard .kcred{margin-top:.7em;font-size:.68em;color:#6B6455}
+.kprint{display:none}
+@media print{
+  html.kprinting #main .page > :not(.kprint){display:none!important}
+  html.kprinting .kprint{display:grid!important;grid-template-columns:1fr 1fr;grid-auto-rows:131mm;width:180mm}
+  html.kprinting .kprint .kcard{border:1px dashed #999;border-radius:0;font-size:11.5pt;padding:6mm;overflow:hidden}
+  html.kprinting.kposter .kprint{grid-template-columns:1fr;grid-auto-rows:auto}
+  html.kprinting.kposter .kprint .kcard{border:2px solid #A63D24;border-radius:6mm;font-size:21pt;padding:14mm 12mm;min-height:250mm}
+}
+
+/* ---- 1.11: evolving dilemmas and transcript lab ---- */
+.evostage .kicker:focus{outline:none}
+.evosit{margin-top:10px;padding:13px 16px;border-left:4px solid var(--olive);background:var(--bg2);border-radius:0 var(--r) var(--r) 0}
+.evosit.new{border-left-color:var(--terra)}
+.evosit .who{display:block;font-family:var(--head);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:4px}
+.evosit p{font-size:1.02rem;line-height:1.55}
+.evothink{margin-top:12px;padding:12px 16px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface)}
+.tscript{display:flex;flex-direction:column;gap:10px}
+.tline{display:flex;flex-direction:column;max-width:min(560px,90%)}
+.tline.ts{align-self:flex-start}
+.tline.tc{align-self:flex-end;align-items:flex-end}
+.tbub{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);padding:11px 15px;border:1px solid var(--line2);background:var(--bg2);border-radius:16px 16px 16px 4px}
+.tline.tc .tbub{border-radius:16px 16px 4px 16px;background:var(--say-bg);color:var(--say-ink);border-color:transparent}
+button.tbub{cursor:pointer}
+button.tbub:hover{box-shadow:var(--shadow)}
+button.tbub[aria-expanded="true"]{box-shadow:inset 0 0 0 2px var(--gold)}
+.tbub .who{display:block;font-family:var(--head);font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:3px}
+.tbub .tt{font-family:var(--speech);font-style:italic;font-size:1.04rem;line-height:1.45}
+.tnote{display:flex;gap:8px;align-items:flex-start;margin-top:6px;padding:9px 12px;border-radius:12px;border:1px dashed var(--olive);background:var(--surface);font-size:.93rem;line-height:1.45;color:var(--ink)}
+.tnote svg.i{color:var(--olive);flex:none;width:16px;height:16px;margin-top:2px}
+.tbetter summary{list-style-position:inside}
+@media print{
+  .evostage[hidden],.evothink[hidden],.tnote[hidden]{display:block!important}
+  .evostage{break-inside:avoid;margin-bottom:10px}
+  .tline{max-width:100%}
+  .tline.tc .tbub{background:#fff;color:#000;border:1px solid #999}
+  .tbub{background:#fff;color:#000}
+  details.tbetter{display:block}details.tbetter > *{display:block}
+}
+
 </style>
 </head>
 <body>
@@ -854,8 +931,8 @@ fieldset.card legend + *{clear:both}
 /* Campus Care Connect toolkit content. Built file: edit src/ and rebuild. */
 window.CCC_EMBLEM = "data:image/webp;base64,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";
 window.CCC = {};
-CCC.book = {"cover": 1, "pub": 2, "initiative": 3, "preface": 4, "howto": 5, "contents": 6, "find": 7, "pocket1": 8, "pocket2": 9, "part1": 10, "ch1": 11, "ch1-session": 12, "sent": 13, "brief": 14, "pfa": 15, "ch-follow": 16, "formulation": 17, "notworking": 18, "repair": 19, "ending": 20, "ch2": 21, "redflags": 22, "qg-anx": 23, "qg-ocd": 24, "qg-mood": 25, "qg-sleep": 26, "qg-loss": 27, "qg-trauma": 28, "qg-eat": 29, "qg-psy": 30, "qg-nd": 31, "accom": 32, "nd-tired": 33, "meds": 34, "meds2": 35, "qg-med": 36, "qg-sv": 37, "qg-sv2": 38, "qg-more": 39, "ch3": 40, "ch3b": 41, "words": 42, "part2": 43, "ch4": 44, "ch4-steps": 45, "traps": 46, "hidden": 47, "ch5": 48, "ch5-ask": 49, "frames": 50, "ch5-safety": 51, "ch6": 52, "sextortion": 53, "part3": 54, "ch7": 55, "signs": 56, "ask": 57, "selfharm": 58, "selfharm2": 59, "tiers": 60, "ch8": 61, "steps": 62, "means": 63, "safetyplan": 64, "after": 65, "postvention": 66, "part4": 67, "ch9": 68, "pocso": 69, "mhca": 70, "records": 71, "sc": 72, "refusal": 73, "pressure": 74, "ch10": 75, "parents-say": 76, "parents-adult": 77, "beliefs": 78, "ch11": 79, "refer-how": 80, "part5": 81, "ch12": 82, "ch12b": 83, "support": 84, "incident": 85, "part6": 86, "case1": 87, "case2": 88, "case3": 89, "case4": 90, "case5": 91, "case6": 92, "case7": 93, "case8": 94, "case9": 95, "skills1": 96, "skills2": 97, "tpl-safety": 98, "tpl-referral": 99, "tpl-note": 100, "tpl-handover": 101, "tpl-supervision": 102, "notes-eg": 103, "tools": 104, "contacts": 105, "gatekeepers": 106, "checklist": 107, "checklist2": 108, "refs1": 109, "refs2": 110, "refs3": 111, "refs4": 112, "back": 113};
-CCC.bookt = {"cover": "Cover", "pub": "About this book", "initiative": "About this initiative", "preface": "Preface", "howto": "How to use this book", "contents": "Contents", "find": "Find what you need", "pocket1": "Pocket card: red flags and crisis steps", "pocket2": "Pocket card: numbers and words", "part1": "Part 1 opener", "ch1": "The first conversation", "ch1-session": "First session map", "sent": "The student who was sent", "brief": "When you have fifteen minutes", "pfa": "Psychological first aid", "ch-follow": "The student comes back", "formulation": "Why this student, why now", "notworking": "When counselling isn't working", "repair": "When you get it wrong", "ending": "Ending well", "ch2": "What students bring", "redflags": "Red flags: act the same day", "qg-anx": "Anxiety and panic", "qg-ocd": "OCD and intrusive thoughts", "qg-mood": "Low mood", "qg-sleep": "Sleep", "qg-loss": "Loss and change", "qg-trauma": "After trauma", "qg-eat": "Eating concerns", "qg-psy": "Psychosis and mania", "qg-nd": "ADHD, learning disorders, autism", "accom": "Exam accommodations", "nd-tired": "When college wears them out", "meds": "Students on medication", "meds2": "Medicines that need extra care", "qg-med": "Medical and health-science students", "qg-sv": "Sexual violence", "qg-sv2": "Harassment and abusive partners", "qg-more": "More things students bring", "ch3": "Students who need extra care", "ch3b": "Extra care, continued", "words": "Words that help", "part2": "Part 2 opener", "ch4": "Academic pressure", "ch4-steps": "Academic pressure: what you do", "traps": "Thinking traps", "hidden": "Effort high, results low", "ch5": "Alcohol and drugs", "ch5-ask": "Asking about alcohol and drugs", "frames": "Brief intervention for drinking", "ch5-safety": "Alcohol and drugs: safety points", "ch6": "Online harms", "sextortion": "Sextortion: the first hour", "part3": "Part 3 opener", "ch7": "Suicide and self-harm", "signs": "Suicide: what to watch for", "ask": "How to ask about suicide", "selfharm": "After self-harm", "selfharm2": "When self-harm keeps happening", "tiers": "From findings to action", "ch8": "Crisis response", "steps": "Crisis response, step by step", "means": "Making the means harder to reach", "safetyplan": "The safety plan", "after": "After an attempt or a hospital stay", "postvention": "When a student dies by suicide", "part4": "Part 4 opener", "ch9": "Confidentiality: when to share", "pocso": "Under 18 and POCSO", "mhca": "Suicide, privacy and records", "records": "Notes, data and online sessions", "sc": "The Supreme Court guidelines", "refusal": "When a student refuses help", "pressure": "When someone senior leans on you", "ch10": "Talking to parents", "parents-say": "What parents say, and what you say back", "parents-adult": "Parents of adult students", "beliefs": "Beliefs families bring", "ch11": "Referral", "refer-how": "How to refer well", "part5": "Part 5 opener", "ch12": "Your own wellbeing", "ch12b": "Support and your plan", "support": "A counsellor needs support too", "incident": "After a critical incident", "part6": "Part 6 opener", "case1": "Case 1: The topper", "case2": "Case 2: Sleep", "case3": "Case 3: The video", "case4": "Case 4: Don't tell", "case5": "Case 5: Quota student", "case6": "Case 6: Cure", "case7": "Case 7: The bathroom", "case8": "Case 8: The counsellor", "case9": "Case 9: The threat", "skills1": "Skills to teach 1", "skills2": "Skills to teach 2", "tpl-safety": "Template safety plan", "tpl-referral": "Template referral note", "tpl-note": "Template session note", "tpl-handover": "Template urgent referral handover", "tpl-supervision": "Template before supervision", "notes-eg": "Two session notes compared", "tools": "Screening tools", "contacts": "Contacts", "gatekeepers": "A page for wardens, teachers and friends", "checklist": "Institution checklist", "checklist2": "Institution checklist, continued", "refs1": "References", "refs2": "References 2", "refs3": "References 3", "refs4": "References 4", "back": "Back cover"};
+CCC.book = {"cover": 1, "pub": 2, "initiative": 3, "preface": 4, "howto": 5, "contents": 6, "find": 7, "pocket1": 8, "pocket2": 9, "part1": 10, "ch1": 11, "ch1-session": 12, "sent": 13, "brief": 14, "pfa": 15, "ch-follow": 16, "formulation": 17, "notworking": 18, "repair": 19, "ending": 20, "ch2": 21, "redflags": 22, "qg-anx": 23, "qg-ocd": 24, "qg-mood": 25, "qg-sleep": 26, "qg-loss": 27, "qg-trauma": 28, "qg-eat": 29, "qg-psy": 30, "qg-nd": 31, "accom": 32, "nd-tired": 33, "meds": 34, "meds2": 35, "qg-med": 36, "qg-sv": 37, "qg-sv2": 38, "qg-more": 39, "ch3": 40, "ch3b": 41, "words": 42, "part2": 43, "ch4": 44, "ch4-steps": 45, "traps": 46, "hidden": 47, "ch5": 48, "ch5-ask": 49, "frames": 50, "ch5-safety": 51, "ch6": 52, "sextortion": 53, "part3": 54, "ch7": 55, "signs": 56, "ask": 57, "selfharm": 58, "selfharm2": 59, "tiers": 60, "ch8": 61, "steps": 62, "means": 63, "safetyplan": 64, "after": 65, "postvention": 66, "part4": 67, "ch9": 68, "pocso": 69, "mhca": 70, "records": 71, "sc": 72, "refusal": 73, "pressure": 74, "ch10": 75, "parents-say": 76, "parents-adult": 77, "beliefs": 78, "ch11": 79, "refer-how": 80, "part5": 81, "ch12": 82, "ch12b": 83, "support": 84, "incident": 85, "part6": 86, "case1": 87, "case2": 88, "case3": 89, "case4": 90, "case5": 91, "case6": 92, "case7": 93, "case8": 94, "case9": 95, "skills1": 96, "skills2": 97, "tpl-safety": 98, "tpl-referral": 99, "tpl-note": 100, "tpl-handover": 101, "tpl-supervision": 102, "notes-eg": 103, "tools": 104, "contacts": 105, "gatekeepers": 106, "checklist": 107, "checklist2": 108, "refs1": 109, "refs2": 110, "refs3": 111, "refs4": 112, "refs5": 113, "back": 114};
+CCC.bookt = {"cover": "Cover", "pub": "About this book", "initiative": "About this initiative", "preface": "Preface", "howto": "How to use this book", "contents": "Contents", "find": "Find what you need", "pocket1": "Pocket card: red flags and crisis steps", "pocket2": "Pocket card: numbers and words", "part1": "Part 1 opener", "ch1": "The first conversation", "ch1-session": "First session map", "sent": "The student who was sent", "brief": "When you have fifteen minutes", "pfa": "Psychological first aid", "ch-follow": "The student comes back", "formulation": "Why this student, why now", "notworking": "When counselling isn't working", "repair": "When you get it wrong", "ending": "Ending well", "ch2": "What students bring", "redflags": "Red flags: act the same day", "qg-anx": "Anxiety and panic", "qg-ocd": "OCD and intrusive thoughts", "qg-mood": "Low mood", "qg-sleep": "Sleep", "qg-loss": "Loss and change", "qg-trauma": "After trauma", "qg-eat": "Eating concerns", "qg-psy": "Psychosis and mania", "qg-nd": "ADHD, learning disorders, autism", "accom": "Exam accommodations", "nd-tired": "When college wears them out", "meds": "Students on medication", "meds2": "Medicines that need extra care", "qg-med": "Medical and health-science students", "qg-sv": "Sexual violence", "qg-sv2": "Harassment and abusive partners", "qg-more": "More things students bring", "ch3": "Students who need extra care", "ch3b": "Extra care, continued", "words": "Words that help", "part2": "Part 2 opener", "ch4": "Academic pressure", "ch4-steps": "Academic pressure: what you do", "traps": "Thinking traps", "hidden": "Effort high, results low", "ch5": "Alcohol and drugs", "ch5-ask": "Asking about alcohol and drugs", "frames": "Brief intervention for drinking", "ch5-safety": "Alcohol and drugs: safety points", "ch6": "Online harms", "sextortion": "Sextortion: the first hour", "part3": "Part 3 opener", "ch7": "Suicide and self-harm", "signs": "Suicide: what to watch for", "ask": "How to ask about suicide", "selfharm": "After self-harm", "selfharm2": "When self-harm keeps happening", "tiers": "From findings to action", "ch8": "Crisis response", "steps": "Crisis response, step by step", "means": "Making the means harder to reach", "safetyplan": "The safety plan", "after": "After an attempt or a hospital stay", "postvention": "When a student dies by suicide", "part4": "Part 4 opener", "ch9": "Confidentiality: when to share", "pocso": "Under 18 and POCSO", "mhca": "Suicide, privacy and records", "records": "Notes, data and online sessions", "sc": "The Supreme Court guidelines", "refusal": "When a student refuses help", "pressure": "When someone senior leans on you", "ch10": "Talking to parents", "parents-say": "What parents say, and what you say back", "parents-adult": "Parents of adult students", "beliefs": "Beliefs families bring", "ch11": "Referral", "refer-how": "How to refer well", "part5": "Part 5 opener", "ch12": "Your own wellbeing", "ch12b": "Support and your plan", "support": "A counsellor needs support too", "incident": "After a critical incident", "part6": "Part 6 opener", "case1": "Case 1: The topper", "case2": "Case 2: Sleep", "case3": "Case 3: The video", "case4": "Case 4: Don't tell", "case5": "Case 5: Quota student", "case6": "Case 6: Cure", "case7": "Case 7: The bathroom", "case8": "Case 8: The counsellor", "case9": "Case 9: The threat", "skills1": "Skills to teach 1", "skills2": "Skills to teach 2", "tpl-safety": "Template safety plan", "tpl-referral": "Template referral note", "tpl-note": "Template session note", "tpl-handover": "Template urgent referral handover", "tpl-supervision": "Template before supervision", "notes-eg": "Two session notes compared", "tools": "Screening tools", "contacts": "Contacts", "gatekeepers": "A page for wardens, teachers and friends", "checklist": "Institution checklist", "checklist2": "Institution checklist, continued", "refs1": "References", "refs2": "References 2", "refs3": "References 3", "refs4": "References 4", "refs5": "References 5", "back": "Back cover"};
 CCC.icons = {"phone": "<rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2\"></rect><path d=\"M11 18.5h2\"></path>", "alert": "<path d=\"M12 3.5 2.8 19.5h18.4z\"></path><path d=\"M12 10v4.2\"></path><path d=\"M12 16.9v.1\"></path>", "check": "<path d=\"M5 12.5l4.5 4.5L19 7.5\"></path>", "clock": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7v5l3.2 2\"></path>", "chat": "<path d=\"M4 5h16v11H9.5L5 20v-4H4z\"></path>", "shield": "<path d=\"M12 3l7.5 3v6c0 4.8-3.3 7.8-7.5 9-4.2-1.2-7.5-4.2-7.5-9V6z\"></path>", "heart": "<path d=\"M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z\"></path>", "user": "<circle cx=\"12\" cy=\"8\" r=\"4\"></circle><path d=\"M4.5 20.5c1-3.8 4-5.8 7.5-5.8s6.5 2 7.5 5.8\"></path>", "users": "<circle cx=\"9\" cy=\"8.5\" r=\"3.5\"></circle><path d=\"M2.5 20c.8-3.4 3.3-5.2 6.5-5.2s5.7 1.8 6.5 5.2\"></path><path d=\"M15.5 5.2a3.5 3.5 0 0 1 0 6.6\"></path><path d=\"M18 14.9c1.8.7 3 2.4 3.5 5.1\"></path>", "book": "<path d=\"M4.5 5.5A2.5 2.5 0 0 1 7 3h12.5v15.5H7a2.5 2.5 0 0 0-2.5 2.5z\"></path><path d=\"M4.5 21V5.5\"></path><path d=\"M8.5 7.5h7\"></path>", "lock": "<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10.5\" rx=\"2\"></rect><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3\"></path>", "link": "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2\"></path><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.2-1.2\"></path>", "eye": "<path d=\"M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle>", "arrow": "<path d=\"M5 12h14\"></path><path d=\"M13 6l6 6-6 6\"></path>", "moon": "<path d=\"M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z\"></path>", "leaf": "<path d=\"M5 19.5C5 10.5 10.5 5 19.5 4.5 19.5 13.5 14 19 5 19.5z\"></path><path d=\"M5 19.5l8.5-8.5\"></path>", "file": "<path d=\"M7 3h7l5 5v13H7z\"></path><path d=\"M14 3v5h5\"></path><path d=\"M10 13h6M10 17h6\"></path>", "camera": "<rect x=\"3\" y=\"6.5\" width=\"18\" height=\"13.5\" rx=\"2\"></rect><circle cx=\"12\" cy=\"13\" r=\"3.5\"></circle><path d=\"M8.5 6.5 10 4h4l1.5 2.5\"></path>", "pill": "<rect x=\"2.5\" y=\"8.5\" width=\"19\" height=\"7\" rx=\"3.5\"></rect><path d=\"M12 8.5v7\"></path>", "bolt": "<path d=\"M13 2.5 4.5 13.5h6.5l-1 8 8.5-11h-6.5z\"></path>", "cloud": "<path d=\"M7 18.5h10a4 4 0 0 0 .3-8A6 6 0 0 0 5.8 11.6 3.5 3.5 0 0 0 7 18.5z\"></path>", "food": "<path d=\"M7 3v18\"></path><path d=\"M4.5 3v5a2.5 2.5 0 0 0 5 0V3\"></path><path d=\"M17 21V3c-2 0-3.5 2.5-3.5 6v4H17\"></path>", "spark": "<path d=\"M12 3v4M12 17v4M3 12h4M17 12h4M5.7 5.7l2.8 2.8M15.5 15.5l2.8 2.8M5.7 18.3l2.8-2.8M15.5 8.5l2.8-2.8\"></path>", "layers": "<path d=\"M12 3 2.5 8 12 13l9.5-5z\"></path><path d=\"M2.5 13 12 18l9.5-5\"></path>", "home": "<path d=\"M3 11 12 4l9 7\"></path><path d=\"M5.5 9.5V20h13V9.5\"></path>", "glass": "<path d=\"M6 3h12l-1.8 18H7.8z\"></path><path d=\"M6.6 8.5h10.8\"></path>", "scale": "<path d=\"M12 3.5v17M6 20.5h12M4 7h16\"></path><path d=\"M7 7l-3 6.5a3 3 0 0 0 6 0z\"></path><path d=\"M17 7l-3 6.5a3 3 0 0 0 6 0z\"></path>", "calendar": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"></rect><path d=\"M3 10h18M8 3v4M16 3v4\"></path>", "flag": "<path d=\"M5.5 21V3.5\"></path><path d=\"M5.5 4h11.5l-2.5 4.5L17 13H5.5\"></path>", "pen": "<path d=\"M4 20l4.2-1L19 8.2 15.8 5 5 15.8z\"></path><path d=\"M13.8 7l3.2 3.2\"></path>", "search": "<circle cx=\"11\" cy=\"11\" r=\"6.5\"></circle><path d=\"M20 20l-4.2-4.2\"></path>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8\"></path>", "wind": "<path d=\"M3 9h11a3 3 0 1 0-3-3\"></path><path d=\"M3 14h15a3 3 0 1 1-3 3\"></path>", "hand": "<path d=\"M8 13V5.5a1.5 1.5 0 0 1 3 0V11\"></path><path d=\"M11 10.5V4a1.5 1.5 0 0 1 3 0v6.5\"></path><path d=\"M14 10.5V5.5a1.5 1.5 0 0 1 3 0V14c0 4-2.5 7-6.5 7-3 0-4.6-1.6-6-4l-1.8-3.2a1.5 1.5 0 0 1 2.5-1.6L8 14\"></path>", "school": "<path d=\"M2.5 9 12 4.5 21.5 9 12 13.5z\"></path><path d=\"M6.5 11v5c1.5 1.6 3.4 2.5 5.5 2.5s4-.9 5.5-2.5v-5\"></path><path d=\"M21.5 9v5\"></path>", "x": "<path d=\"M6 6l12 12M18 6 6 18\"></path>", "wifi": "<path d=\"M2.5 9a14 14 0 0 1 19 0\"></path><path d=\"M5.5 12.5a9.5 9.5 0 0 1 13 0\"></path><path d=\"M8.7 16a5 5 0 0 1 6.6 0\"></path><path d=\"M12 19.5v.1\"></path>", "menu": "<path d=\"M4 7h16M4 12h16M4 17h16\"></path>", "back": "<path d=\"M15 5l-7 7 7 7\"></path>", "next": "<path d=\"M9 5l7 7-7 7\"></path>", "copy": "<rect x=\"8.5\" y=\"8.5\" width=\"11\" height=\"11\" rx=\"2\"></rect><path d=\"M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5\"></path>", "print": "<path d=\"M7 9V4h10v5\"></path><rect x=\"4\" y=\"9\" width=\"16\" height=\"8\" rx=\"2\"></rect><path d=\"M7 14h10v6H7z\"></path>", "download": "<path d=\"M12 4v11\"></path><path d=\"M7 10.5l5 5 5-5\"></path><path d=\"M5 20h14\"></path>", "share": "<circle cx=\"17.5\" cy=\"6\" r=\"2.5\"></circle><circle cx=\"6.5\" cy=\"12\" r=\"2.5\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"2.5\"></circle><path d=\"M8.7 10.8l6.6-3.6M8.7 13.2l6.6 3.6\"></path>", "play": "<path d=\"M8 5.5v13l10-6.5z\"></path>", "pause": "<path d=\"M8.5 5.5v13M15.5 5.5v13\"></path>", "reset": "<path d=\"M4.5 12a7.5 7.5 0 1 0 2.2-5.3\"></path><path d=\"M4.5 4.5v3.5H8\"></path>", "grid": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>", "gear": "<circle cx=\"12\" cy=\"12\" r=\"3\"></circle><path d=\"M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4L18 18M6 18l1.6-1.6M16.4 7.6L18 6\"></path>", "tick": "<path d=\"M5 12.5l4.5 4.5L19 7.5\"></path>", "external": "<path d=\"M14 5h5v5\"></path><path d=\"M19 5l-8 8\"></path><path d=\"M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10\"></path>", "text": "<path d=\"M5 7V5h14v2\"></path><path d=\"M12 5v14\"></path><path d=\"M9 19h6\"></path>", "star": "<path d=\"M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z\"></path>", "route": "<circle cx=\"6\" cy=\"18\" r=\"2.2\"></circle><circle cx=\"18\" cy=\"6\" r=\"2.2\"></circle><path d=\"M8 18h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7\"></path>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"></circle><path d=\"M15.5 8.5l-2 5-5 2 2-5z\"></path>", "lab": "<path d=\"M9 3.5h6\"></path><path d=\"M10 3.5v6L5 18.5a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9.5v-6\"></path><path d=\"M7.5 14.5h9\"></path>", "stack": "<path d=\"M12 3.5l8.5 4.5-8.5 4.5L3.5 8z\"></path><path d=\"M3.5 12l8.5 4.5 8.5-4.5\"></path><path d=\"M3.5 16l8.5 4.5 8.5-4.5\"></path>", "court": "<path d=\"M2.5 9.5 12 4l9.5 5.5z\"></path><path d=\"M5 9.5V19M9.5 9.5V19M14.5 9.5V19M19 9.5V19\"></path><path d=\"M3 21h18\"></path>"};
 /* Campus Care Connect toolkit: content part 1 (numbers, crisis protocols).
    Macros in strings: {{tel:NUMBER}}  {{p:handbookKey}}  {{go:route|label}}  {{url:domain/path|label}} */
@@ -913,7 +990,7 @@ CCC.localFields = [
 /* ---------- Crisis protocols: summaries of the handbook's crisis pathways ---------- */
 CCC.danger = {
   q: `Crisis protocols`,
-  sub: `Summaries of the handbook's crisis pathways, so you can check nothing has been missed. Your institution's own protocol comes first, and none of this replaces your judgement or your senior's. Each one ends the same way: a note written today, a senior told, a follow-up fixed.`,
+  sub: `Summaries of the handbook's crisis pathways, so you can check nothing has been missed. Follow your institution's own protocol, within the law; none of this replaces your judgement or your senior's. Each one ends the same way: a note written today, a senior told, a follow-up fixed.`,
   options: [
     { id: `attempt`, t: `They've taken something, are hurt, or have the means with them`, tone: `now` },
     { id: `plan`, t: `They have a plan, are preparing, or have tried recently`, tone: `today` },
@@ -947,7 +1024,7 @@ CCC.danger = {
         `Make the means harder to reach, with their consent and the family's or warden's help.`,
         `A medical emergency goes by ambulance. Otherwise, a responsible adult takes them to a service that has agreed to see them today. Check they arrived.`
       ],
-      after: `Ask the questions in order, and write down their exact words. Follow up within 24 to 72 hours.`,
+      after: `Ask the questions in order, and write down their exact words. Follow up within 72 hours, and after any missed appointment.`,
       tools: [`cssrs`, `safety`, `refer`, `note`], pages: [`steps`, `means`, `tiers`]
     },
     thoughts: {
@@ -1002,7 +1079,7 @@ CCC.danger = {
       h: `Believe them, and help them get care soon`,
       steps: [
         `Believe them, and make it clear that it wasn't their fault. Explain their choices and anything the law requires, and decide next steps together wherever you can.`,
-        `Medical care as soon as possible: medicine to prevent HIV within 72 hours; emergency contraception up to 5 days. Care still matters after that.`,
+        `Medical care as soon as possible: medicine to prevent HIV within 72 hours; emergency contraception pills work best within 72 hours, a copper IUD up to 5 days. Care still matters after that.`,
         `For rape and other specified sexual offences, all hospitals, public or private, must give free treatment and inform the police. Tell them before they go.`,
         `The medico-legal examination needs their consent. Whether to make a police complaint is an adult survivor's decision.`,
         `Ask about suicide, and where they'll be safe tonight.`
@@ -1643,7 +1720,7 @@ CCC.handouts = [
     src: `Campus Care Connect handbook, Department of Psychiatry, St. John's Medical College.` },
 
   { id: `h-help`, t: `Where to get help`, for: `Every student`, mins: 1, numbers: true,
-    lead: `Save these numbers in your phone today. All are free to call.`,
+    lead: `Save these numbers in your phone today. The services are free; ordinary call charges may apply to the two mobile numbers.`,
     blocks: [],
     src: `Checked December 2026.` }
 ];
@@ -1865,7 +1942,7 @@ CCC.about = {
     [`Assess and support`, `Trained campus counsellors. Most of the toolkit is written for this level.`],
     [`Specialist practice`, `Approaches marked "Specialist training" need further training and supervision before you use them on your own.`]
   ],
-  status: `Sources and phone numbers were last checked on 11 December 2026. The legal summaries haven't had formal legal review, and the toolkit itself hasn't yet been evaluated in use: treat it as a reference that is still being tested, and tell us what you find.`,
+  status: `Sources and phone numbers were last checked on 15 December 2026. The legal summaries haven't had formal legal review, and the toolkit itself hasn't yet been evaluated in use: treat it as a reference that is still being tested, and tell us what you find.`,
   not: [
     `It isn't a clinical service, and it isn't advice from St. John's about any particular student.`,
     `It isn't a script. Each student needs your own listening, questions and judgement; the example wording is there to adapt, not to read out.`,
@@ -1927,7 +2004,7 @@ CCC.sources = [
   `Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD. Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. Ann Intern Med. 2016;165(2):125-33.`,
   `Bien TH, Miller WR, Tonigan JS. Brief interventions for alcohol problems: a review. Addiction. 1993;88(3):315-35.`,
   `Miller WR, Rollnick S. Motivational Interviewing: Helping People Change and Grow. 4th ed. New York: Guilford Press; 2023.`,
-  `Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving students' learning with effective learning techniques. Psychol Sci Public Interest. 2013;14(1):4-58.`,
+  `Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving students' learning with effective learning techniques: promising directions from cognitive and educational psychology. Psychol Sci Public Interest. 2013;14(1):4-58.`,
   `Kishor M, Chandran S, Vinay HR, Ram D. Suicide among Indian doctors. Indian J Psychiatry. 2021;63(3):279-84.`,
   `Gibbs G. Learning by Doing: A Guide to Teaching and Learning Methods. Oxford: Further Education Unit, Oxford Polytechnic; 1988.`,
   `The Digital Personal Data Protection Act, 2023, and the Digital Personal Data Protection Rules, 2025.`,
@@ -2127,7 +2204,7 @@ CCC.topics = [
       `For homesickness: set times for calls home, one club or group, a senior student as a guide.`,
       `Planning ahead for anniversaries and results days.`
     ],
-    refer: [`Depression or suicidal thinking.`, `Grief that stops them functioning, early on or after six months.`, `Trauma symptoms after a sudden death.`],
+    refer: [`Depression or suicidal thinking.`, `Grief that badly disrupts life early on, or stays intense past six months.`, `Trauma symptoms after a sudden death.`],
     avoid: [`Telling them how they should feel, or by when they should be over it.`],
     tools: [`cssrs`, `h-firstyear`, `h-plan`], pages: [`qg-loss`],
     src: `Campus Care Connect handbook; WHO ICD-11 (prolonged grief disorder).` },
@@ -2259,7 +2336,7 @@ CCC.topics = [
     k: `rape sexual assault abuse attacked forced consent harassment teacher faculty touching stalking complaint icc internal committee partner boyfriend girlfriend abusive controlling violence`,
     sum: `Sexual assault, sexual harassment on campus and abuse by a partner are under-reported. The first response shapes what the student does next. An adult survivor decides about police complaints; for anyone under 18, reporting is mandatory.`,
     assess: [
-      `Safety now, injuries, and time since an assault: medicine to prevent HIV works best as soon as possible, within 72 hours, and emergency contraception up to 5 days.`,
+      `Safety now, injuries, and time since an assault: medicine to prevent HIV works best as soon as possible, within 72 hours; emergency contraception pills work best within 72 hours, and a copper IUD up to 5 days.`,
       `What support they want, and who already knows.`,
       `Harassment: who, where, how often, differences in power, fear of retaliation.`,
       `Partner abuse: threats, monitoring of the phone, control of money, sexual coercion, escalation.`,
@@ -2272,7 +2349,7 @@ CCC.topics = [
       `Explaining the options: a medico-legal examination with consent, a police complaint, the Internal Committee, the One Stop Centre.`,
       `Safety planning for partner abuse: a safe way to contact them, and where they could go.`
     ],
-    refer: [`One Stop Centre (Sakhi) in each district; medical care; free legal aid (NALSA, 15100); trauma-focused care if symptoms persist.`],
+    refer: [`One Stop Centre (Sakhi), in most districts; medical care; free legal aid (NALSA, 15100); trauma-focused care if symptoms persist.`],
     avoid: [`Pressing for details or questioning their account.`, `Mediating between the survivor and the accused.`],
     tools: [`note`], pages: [`qg-sv`, `qg-sv2`, `pocso`],
     src: `Bharatiya Nagarik Suraksha Sanhita 2023, section 397; UGC sexual harassment regulations, 2015; One Stop Centre scheme, Mission Shakti.` },
@@ -2341,7 +2418,7 @@ CCC.topics = [
     refer: [`Depression, an anxiety disorder, a suspected learning disorder or ADHD, or suicidal thoughts.`],
     avoid: [`Treating it as a motivation problem without assessing mood and sleep.`],
     tools: [`phq9`, `gad7`, `h-exams`, `h-parents`], pages: [`ch4`, `ch4-steps`, `traps`, `hidden`],
-    src: `Kishor M, Vinay HR, Kusuma KS, Kantanavar P, Chandran S. Int J Health Allied Sci. 2018;7:210-1; Dunlosky J, et al. Improving students' learning with effective learning techniques. Psychol Sci Public Interest. 2013;14(1):4-58.` },
+    src: `Kishor M, Vinay HR, Kusuma KS, Kantanavar P, Chandran S. Int J Health Allied Sci. 2018;7:210-1; Dunlosky J, et al. Improving students' learning with effective learning techniques: promising directions from cognitive and educational psychology. Psychol Sci Public Interest. 2013;14(1):4-58.` },
 
   { id: `medstudents`, g: `clinical`, t: `Medical and health-science students`,
     k: `medical student mbbs nursing dental pharmacy intern resident wards hospital doctor medicines access duty`,
@@ -2420,7 +2497,7 @@ CCC.topics = [
     helps: [
       `Explaining the limits at the start, and again before you share anything.`,
       `Adult students decide what their parents are told, unless their life is at serious risk.`,
-      `Fitness to continue a course is a medical decision: offer an assessment, with consent.`,
+      `Whether a student can continue a course is the institution's decision, informed by a medical opinion and reasonable accommodations: offer an assessment, with consent.`,
       `Notes kept securely and apart from academic files; never on WhatsApp or personal email; kept and destroyed by written policy.`,
       `Online sessions: confirm identity and location each time, an emergency contact, privacy at their end, no recording without written consent.`
     ],
@@ -2575,7 +2652,7 @@ CCC.assess = [
     blocks: [
       { h: `Areas to cover`, list: [`Risk to self: suicide, self-harm, self-neglect.`, `Risk to others.`, `Risk from others: abuse, exploitation, ragging, an unsafe home.`, `Accidental risk: intoxication, reckless behaviour in mania.`] },
       { h: `What shapes it`, list: [`Fixed factors: past attempts (one of the most important), family history of suicide, earlier trauma.`, `Changeable factors: hopelessness, depression, insomnia, agitation, substance use, a fresh loss or humiliation, access to means.`, `Protective factors: people they trust, reasons for living, willingness to seek help, means out of reach. These don't cancel a plan.`] },
-      { h: `Same-day red flags`, list: [`Suicidal thoughts with a plan, preparation or intent, or a recent attempt.`, `Hearing voices, fixed false beliefs, or speech that doesn't make sense.`, `Days without sleep with high energy, big spending or reckless acts.`, `Severe intoxication or withdrawal: confusion, shaking, fits, seeing things.`, `Not eating or drinking, fainting, rapid weight loss.`, `Current abuse or danger, above all for anyone under 18.`, `Confusion or a sudden change in behaviour with fever, a head injury or a severe headache.`, `For an overdose, severe intoxication or withdrawal, fainting, or confusion with fever or a head injury, medical care comes first: call 112.`] },
+      { h: `Same-day red flags`, list: [`Suicidal thoughts with a plan, preparation or intent, or a recent attempt.`, `Hearing voices, fixed false beliefs, or speech that doesn't make sense.`, `Days without sleep with high energy, big spending or reckless acts.`, `Severe intoxication or withdrawal: confusion, shaking, fits, seeing things.`, `Fainting, can't keep fluids down, fast weight loss (weight loss alone: a medical check today).`, `Current abuse or danger, above all for anyone under 18.`, `Confusion or a sudden change in behaviour with fever, a head injury or a severe headache.`, `For an overdose, severe intoxication or withdrawal, fainting, or confusion with fever or a head injury, medical care comes first: call 112.`] },
       { h: `Writing it down`, list: [`What you asked and what they said, in their words.`, `Your understanding: what could happen, what would make it more or less likely.`, `What you did, who you told and when, and when you will review it.`] },
       { text: `No scale predicts who will die by suicide. Use scales and categories to decide how fast to act, never to label a student low risk and close the file.` }
     ],
@@ -2718,7 +2795,7 @@ CCC.law = [
   { t: `Digital Personal Data Protection Act, 2023, and Rules, 2025`, rows: [[`Commencement`, `The Rules were notified in November 2025 and come in by phases. The core duties on organisations that handle personal data (notices, consent, security, children's data, retention) apply from May 2027; the earlier IT rules on sensitive personal data apply until then.`], [`What it means for records`, `Counselling records are personal data: keep them secure, use them only for the purpose they were collected for, and keep them no longer than your institution's policy says. For under-18s, verifiable parental consent generally applies, with limited exemptions for health services and educational institutions. Take institutional advice.`]], links: [[`Government summary of the Rules (PIB)`, `https://pib.gov.in/PressReleasePage.aspx?PRID=2190655`]] },
   { t: `Rights of Persons with Disabilities Act, 2016`, rows: [[`Reasonable accommodation`, `Students with disabilities, including autism, specific learning disabilities and mental illness, are entitled to reasonable accommodation in education and examinations, shaped to their individual needs.`], [`Benchmark disability`, `In Vikash Kumar v. UPSC (2021) the Supreme Court held that a benchmark disability certificate is not a precondition for accommodations such as a scribe, and later cases extended this to extra time. Institutions may still ask for medical documentation.`]], links: [[`Vikash Kumar v. UPSC, judgment`, `https://api.sci.gov.in/supremecourt/2019/19177/19177_2019_36_1503_26115_Judgement_11-Feb-2021.pdf`]] },
   { t: `UGC regulations and guidelines`, rows: [[`Ragging, 2009`, `UGC Regulations on Curbing the Menace of Ragging in Higher Educational Institutions: anti-ragging committees and squads, undertakings, and a national helpline. Staff who fail to report or act on ragging can face disciplinary action.`], [`Sexual harassment, 2015`, `Higher education institutions must have an Internal Complaints Committee for women employees and students.`], [`Mental health policy, 2026`, `The UGC circulated draft Guidelines on a Uniform Policy on Mental Health and Well-Being for Higher Educational Institutions on 13 January 2026, for consultation. The draft proposes a mental health and wellbeing centre and a monitoring committee in every institution. Check the UGC website for whether a final version has been issued.`]], links: [[`UGC`, `https://www.ugc.gov.in`]] },
-  { t: `Supreme Court of India`, rows: [[`Sukdeb Saha v. State of Andhra Pradesh, 2025 INSC 893`, `Fifteen guidelines for educational institutions on student mental health and suicide prevention: policy, counsellors, referral protocols, staff training, confidential reporting, and restricting access to high-risk places. The duties fall on institutions; a counsellor can't meet them alone. The checklist is under Your campus.`], [`National Task Force, 2025`, `In Amit Kumar v. Union of India, the Court set up a National Task Force on student mental health and suicide prevention in higher education, chaired by Justice (Retd) S. Ravindra Bhat. It gave an interim report in November 2025.`]], links: [[`The National Task Force`, `https://www.india.gov.in/spotlight/national-task-force`]] },
+  { t: `Supreme Court of India`, rows: [[`Sukdeb Saha v. State of Andhra Pradesh, 2025 INSC 893`, `Fifteen guidelines for educational institutions on student mental health and suicide prevention: policy, counsellors, referral protocols, staff training, confidential reporting, and restricting access to high-risk places. The duties fall on institutions; a counsellor can't meet them alone. The checklist is under Your campus.`], [`National Task Force, 2025`, `In Amit Kumar v. Union of India, the Court set up a National Task Force on student mental health and suicide prevention in higher education, chaired by Justice (Retd) S. Ravindra Bhat. It submitted interim reports in November 2025 and June 2026, with a final report to follow: check for it.`]], links: [[`The National Task Force`, `https://www.india.gov.in/spotlight/national-task-force`]] },
   { t: `National programmes`, rows: [[`Tele-MANAS, 2022`, `The national tele mental health service: 14416 or 1-800-891-4416, free and open 24 hours.`], [`National Suicide Prevention Strategy, 2022`, `India's first national strategy for suicide prevention.`], [`MANODARPAN, 2020`, `Ministry of Education initiative for students' psychosocial support.`], [`UMMEED, 2023`, `Ministry of Education guidelines for schools on preventing suicide.`]] }
 ];
 
@@ -3445,7 +3522,7 @@ CCC.builders.concern = {
 };
 CCC.builders.report = {
   name: `Service report`, short: `Numbers and themes for a term or a year, with no student identifiable.`,
-  intro: `A report of numbers alone says little about quality. Add waiting times, follow-up, referrals completed, prevention work and what students said. Keep every figure aggregate, and leave out any number small enough to identify someone.`,
+  intro: `A report of numbers alone says little about quality. Add waiting times, follow-up, referrals completed, prevention work and what students said. Keep every figure aggregate, and leave out any number small enough, or any mix of details such as course, year and hostel, that could identify someone.`,
   fields: [
     { id: `period`, t: `Period`, type: `text`, half: true, ph: `July to December 2026` },
     { id: `me`, t: `Counsellor`, type: `text`, def: `@me`, half: true },
@@ -3679,11 +3756,10 @@ CCC.changes = [
 /* Version 1.3: in-session help, second thoughts, safeguarding, limited resources, about and governance */
 CCC.meta.version = `1.3`;
 /* Independent review is now recorded page by page in c12.js (CCC.reviews). */
-CCC.meta.reportTo = ``;    /* an email address for reports; until set, reports are copied and sent by hand */
 
 /* ---------- The next five minutes ---------- */
 CCC.next5 = {
-  lead: `For the moments when a session suddenly gets hard. Each card takes under a minute to read. Your judgement and your institution's crisis protocol come first.`,
+  lead: `For the moments when a session suddenly gets hard. Each card takes under a minute to read. Use your judgement, and follow your institution's crisis protocol.`,
   cards: [
     { id: `crying`, t: `A student starts crying`,
       first: [`Slow down and let it happen. Crying is often relief, not a crisis.`, `Stay with them: a quiet acknowledgement, a pause, tissues within reach rather than pressed on them.`, `When they're ready, ask what the tears are about, or what came up just then.`, `Leave time before the end so they don't walk out mid-flood.`],
@@ -3875,7 +3951,7 @@ CCC.notdo = {
 CCC.safeguard = {
   lead: `Students under 18, and anyone who discloses abuse, need a different approach to consent, confidentiality and reporting. This page summarises the law and good practice. It hasn't had formal legal review: for a specific case, follow your institution's procedure and take legal advice.`,
   disclose: [`Listen. Let them tell it in their own words, at their own pace.`, `Don't question for detail or ask leading questions. Investigating is for the police and other authorities.`, `Tell them it was right to tell you, and that it isn't their fault.`, `Don't promise to keep it secret. Explain what you have to do, and who you'll tell.`, `Check immediate safety: is this student, or any other child, in danger now?`, `Write down what they said, in their words, with the date and time, as soon as you can.`, `Report as the law and your institution's procedure require, and tell your senior the same day.`, `Keep supporting them. Telling is often the start of a hard time.`, `Look after yourself, and use supervision.`],
-  minors: [`A student under 18 is a child in law, whatever their course or year.`, `Explain confidentiality and its limits in words they understand. Ask for their agreement as well as a parent's consent where your institution requires it.`, `Involve a parent or guardian as a rule, unless a parent may be the source of harm or involving them would put the student at risk.`, `Don't offer a 16-year-old the confidentiality you would offer a 22-year-old.`],
+  minors: [`A student under 18 is a child in law, whatever their course or year.`, `Explain confidentiality and its limits in words they understand. Ask for their agreement as well as a parent's consent where your institution requires it.`, `A parent or guardian usually needs to be involved, and the law may require their consent for some decisions. Weigh the student's maturity and wishes, what the help involves, and safety. Don't involve a parent who may be the source of harm, or where it would put the student at risk.`, `Don't offer a 16-year-old the confidentiality you would offer a 22-year-old.`],
   pocso: [`Anyone who knows of, or suspects, sexual abuse of a child, or fears it is likely, must report it to the Special Juvenile Police Unit or the local police (section 19).`, `Not reporting is an offence, punishable with up to six months in prison, a fine or both. The person in charge of an institution who fails to report an offence by someone under their control faces up to a year (section 21).`, `The duty applies whatever the child wants, and whether or not you are sure. You don't need proof; the police investigate.`, `The police must then report to the Child Welfare Committee and the Special Court within 24 hours, and arrange care and protection if the child needs it.`],
   rows: [
     [`A student under 18 discloses sexual abuse`, `Report under POCSO. Make sure they're safe today, and tell them what will happen next.`],
@@ -4048,7 +4124,7 @@ CCC.dilemmas = [
       { t: `Refuse to share anything at all about the service.`, q: `part`, fb: `Confidentiality is protected, but management has a fair interest in numbers, themes and workload. An outright refusal damages the working relationship.` },
       { t: `Ask every student to sign a blanket consent to share.`, q: `poor`, fb: `Consent made a condition of the service isn't freely given, and blanket consent isn't informed consent.` }
     ],
-    key: `Share aggregate information about the service freely. Share information about a student only with their consent, or when the law or a serious risk requires it.`,
+    key: `Share anonymised totals and themes about the service, but check that a small group, a rare problem or a mix of details can't point to anyone. Share information about a student only with their consent, or when the law or a serious risk requires it.`,
     links: [[`#write-report`, `Service report`], [`#language-management`, `Management asks for names or details`]] },
   { id: `corridor`, cat: `conf`, t: `A teacher asks what's wrong`,
     c: `A professor stops you in the corridor. "Priya from second year sees you, doesn't she? What's going on with her? Her marks have dropped."`,
@@ -4064,11 +4140,11 @@ CCC.dilemmas = [
     c: `A caller says he's a police officer, and asks whether a named student has been seeing you and what she has told you.`,
     opts: [
       { t: `Answer his questions. The police have authority.`, q: `poor`, fb: `You can't verify who is calling, and a phone call isn't a legal requirement to disclose.` },
-      { t: `Ask for a written request on official letterhead, through your institution, and take advice before replying.`, q: `good`, fb: `Information can be shared when the law requires it. A written request lets you check it, take advice and share only what is required.` },
+      { t: `Ask for a written request on official letterhead, through your institution, and take advice before replying.`, q: `good`, fb: `A written request lets you check who is asking and on what legal basis, and take advice. A letter alone doesn't make disclosure lawful: share only what a specific law or a court order requires, or what the student agrees to.` },
       { t: `Hang up and forget it.`, q: `part`, fb: `It protects her for now, but an official inquiry won't go away. Record the call and tell your senior.` },
       { t: `Tell the student the police called, and ask what she wants you to do.`, q: `part`, fb: `Often right, unless telling her could put someone at risk or obstruct an investigation. Take advice first.` }
     ],
-    key: `Confirm identity, ask for the request in writing, share only what the law requires, and take advice.`,
+    key: `Confirm identity, and ask for the request in writing with its legal basis. A letter alone doesn't oblige you to disclose: take advice, and share only what the law requires.`,
     links: [[`#t-confidentiality`, `Confidentiality`], [`#law`, `Law and policy`]] },
   { id: `fees`, cat: `fam`, t: `"I pay his fees. I have a right to know."`,
     c: `The father of a 20-year-old student phones, angry. "I'm paying his fees. I have a right to know what he's telling you."`,
@@ -4088,7 +4164,7 @@ CCC.dilemmas = [
       { t: `Call her parents straight after the session.`, q: `poor`, fb: `Acting behind her back breaks trust and ignores her reasons, which may matter for her safety.` },
       { t: `Keep seeing her and decide later.`, q: `part`, fb: `Building trust first can be reasonable for a short time, but delay can't go on indefinitely, and safety must be checked.` }
     ],
-    key: `With a minor, involve parents as a rule, but plan it with the student, and check that home is safe.`,
+    key: `With a minor, a parent or guardian usually needs to be involved, and the law may require it for some decisions. How and when depends on her maturity and wishes, what the help involves, and whether home is safe: plan it with her.`,
     links: [[`#t-minors`, `Students under 18`], [`#safeguarding`, `Safeguarding and under-18s`]] },
   { id: `friendrequest`, cat: `bound`, t: `A friend request`,
     c: `After a few good sessions, a student sends you a friend request on Instagram, with a message saying thank you.`,
@@ -4164,11 +4240,11 @@ CCC.dilemmas = [
     c: `After a hospital stay, a student wants to rejoin classes. The college asks you to certify that she is "mentally fit and no longer a risk".`,
     opts: [
       { t: `Sign it. She seems much better.`, q: `poor`, fb: `Fitness and risk aren't yours to certify, and no one can certify future safety.` },
-      { t: `Explain that fitness to return is for her treating doctor, and offer to help plan her return with her consent.`, q: `good`, fb: `Within your competence, and useful. A return plan agreed with her is worth more than a certificate.` },
+      { t: `Explain that you can't certify fitness or risk. Her treating doctor can give a clinical opinion, and the college decides on her return, with reasonable accommodations. Offer to help plan it with her consent.`, q: `good`, fb: `Within your competence, and useful. A return plan agreed with her is worth more than a certificate.` },
       { t: `Refuse to be involved.`, q: `part`, fb: `Right about the certificate, but she may need your support as she returns.` },
       { t: `Write that she "attended counselling regularly".`, q: `part`, fb: `Factual and within your role, if she consents, but make sure it can't be read as a statement of fitness.` }
     ],
-    key: `Don't certify what lies outside your role. No one can certify that a person is no longer at risk.`,
+    key: `Don't certify what lies outside your role. A doctor's recommendation is clinical advice; returning to study is the institution's decision, and it must consider reasonable accommodations. No one can certify that a person is no longer at risk.`,
     links: [[`#d-certificate`, `Difficult decisions: certificates`], [`#t-after`, `After a crisis`]] },
   { id: `screening`, cat: `inst`, t: `Screen everyone, and send the names`,
     c: `The college wants every student screened with the PHQ-9, and the names of "high scorers" sent to the dean's office.`,
@@ -4333,7 +4409,7 @@ CCC.rehearse = [
   { id: `return`, t: `A student returns after a psychiatric admission`, people: `Student, counsellor, faculty, treating psychiatrist, family`,
     sit: `Arun, 20, is coming back after three weeks in hospital for a manic episode. His head of department wants to know whether he is "safe" to attend practicals.`,
     views: [[`Arun`, `Wants to catch up without being watched or gossiped about. Worried about side effects in class.`], [`Head of department`, `Wants reassurance about safety and the attendance rules.`], [`Psychiatrist`, `Wants him to keep taking his medicine, sleep regularly and attend follow-up.`], [`Family`, `Anxious; may want daily reports.`]],
-    role: `Support Arun's return and coordinate a plan with his consent. Fitness and risk are for the treating psychiatrist.`,
+    role: `Support Arun's return and coordinate a plan with his consent. The treating psychiatrist advises on his health and risk; the college decides about practicals, with reasonable accommodations.`,
     share: `With Arun's consent, practical needs: a lighter load, deadlines, an exam plan. Not his diagnosis, unless he chooses.`,
     steps: [`Meet Arun before he returns, and agree what he wants shared.`, `With consent, ask the psychiatrist for advice on workload and early warning signs.`, `Agree a written return plan with the department: adjustments, whom he can go to, and a review date.`, `Agree what happens if early signs return.`],
     qs: [`What does each person need, and what can't they have?`, `What will you say when the head of department asks, "Is he safe?"`, `What would make the plan feel like support rather than surveillance?`],
@@ -4504,7 +4580,7 @@ CCC.positions = [
     pos: `Report it to the police or Special Juvenile Police Unit the same day. Your institution can support the report, but can't delay or block it. If a parent, a senior or the head is accused, go straight to the police.`,
     links: [[`#now-minor`, `Crisis: under 18`], [`#safeguarding`, `Safeguarding`], [`#t-minors`, `Students under 18`]], tools: [], pages: [`pocso`] },
   { id: `sv`, t: `After sexual violence`,
-    pos: `Medicine to prevent HIV as soon as possible, within 72 hours; emergency contraception as soon as possible, up to 5 days. For rape and other specified sexual offences, all hospitals must give free treatment and inform the police. Explain the choices and what the law requires, and decide next steps together wherever you can.`,
+    pos: `Medicine to prevent HIV as soon as possible, within 72 hours; emergency contraception as soon as possible: pills work best within 72 hours, a copper IUD up to 5 days. Other infections, tetanus and hepatitis B are checked too. For rape and other specified sexual offences, all hospitals must give free treatment and inform the police. Explain the choices and what the law requires, and decide next steps together wherever you can.`,
     links: [[`#now-assault`, `Crisis: sexual assault`], [`#t-sv`, `Sexual violence`], [`#law`, `Law and policy`]], tools: [], pages: [`qg-sv`] },
   { id: `refusal`, t: `When a student refuses help`,
     pos: `You can't detain anyone. In immediate danger, call 112 and get the student to an emergency department. Admission and emergency treatment are decided by doctors and the police under the Mental Healthcare Act, not by you.`,
@@ -4522,7 +4598,7 @@ CCC.bookFixes = {
   lead: `The handbook was revised on 11 December 2026 after an editorial review. If you downloaded or printed it before then, these are the changes that matter most:`,
   items: [
     `"No plan" doesn't mean safe: act today if the student is getting worse, very distressed, intoxicated, has self-harmed, can't agree a safety plan, or you're unsure.`,
-    `After sexual violence, medicine to prevent HIV works within 72 hours, but emergency contraception can work up to 5 days.`,
+    `After sexual violence, medicine to prevent HIV works within 72 hours; emergency contraception pills work best within 72 hours, and a copper IUD up to 5 days.`,
     `POCSO reports go to the police the same day. Your institution can help, but can't delay or block a report.`,
     `Family involvement in a crisis means a safe family member or trusted adult, and never someone who may be the source of harm.`,
     `Confidentiality scripts now say "wherever possible, I'll talk it through with you first", not a promise to tell first in every case.`,
@@ -4953,7 +5029,7 @@ CCC.changes.unshift([`1.6`, `12 December 2026`, [
 CCC.about.made = CCC.about.made.replace(`, the faculty training modules on counselling students`, `, the psychiatry manual and online course the department ran in 2020 for doctors from other departments on COVID-19 duty, the faculty training modules on counselling students`);
 CCC.about.ai = `The content comes from the department's clinical work, teaching and earlier resources, and from the sources named on each page. Claude, an AI model made by Anthropic, helped organise, draft and refine it and write the code; the illustrations were made with an AI image generator. The authors are responsible for the content.`;
 
-CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, and again on 12 December 2026 after a full proofread and legal check. If you downloaded it before then, these are the changes that matter most:`;
+CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, and again on 12 December 2026 after a full proofread and a check of its legal statements. If you downloaded it before then, these are the changes that matter most:`;
 CCC.bookFixes.items.splice(3, 0,
   `POCSO has no exception for a consensual relationship with someone under 18: the duty to report still applies.`,
   `Ragging: your college's anti-ragging rules may require staff to report it. Check them, and tell students at the start what you must pass on.`
@@ -4962,7 +5038,7 @@ CCC.bookFixes.items.splice(3, 0,
 CCC.meta.version = `1.7`;
 CCC.meta.updated = `14 December 2026`;
 CCC.changes.unshift([`1.7`, `12 December 2026`, [
-  `Handbook revised after a full proofread and a legal check: the chapter numbers on its part pages, clearer wording on POCSO and consensual relationships, ragging, confidentiality under the Mental Healthcare Act and exam accommodations, and a clearer St. John's emblem on the back cover.`,
+  `Handbook revised after a full proofread and a check of its legal statements: the chapter numbers on its part pages, clearer wording on POCSO and consensual relationships, ragging, confidentiality under the Mental Healthcare Act and exam accommodations, and a clearer St. John's emblem on the back cover.`,
   `The department's 2020 psychiatry pre-reading manual and online course for doctors on COVID-19 duty is now among the sources, and the handbook has an editor's note on how it was made.`,
   `Matching corrections here: ragging, POCSO, One Stop Centres and the Supreme Court checklist.`
 ]]);
@@ -4991,7 +5067,7 @@ CCC.about.thanks = `Our work with students has grown over the past decade under 
 
 CCC.about.ai = `The content comes from the department's clinical work, teaching and earlier resources, and from the sources named on each page. Claude, an AI model made by Anthropic, helped organise, draft and refine it and write the code, so that a small team could turn years of teaching into one resource in time for the workshop. The illustrations were made with an AI image generator. The clinical judgement, the decisions and the responsibility for the content are the authors'.`;
 
-CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, on 12 December 2026 after a full proofread and legal check, and on 14 December 2026 after a second editorial review. If you downloaded it before then, these are the changes that matter most:`;
+CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, on 12 December 2026 after a full proofread and a check of its legal statements, and on 14 December 2026 after a second editorial review. If you downloaded it before then, these are the changes that matter most:`;
 CCC.bookFixes.items.unshift(
   `Emergencies come first: an overdose, an injury, collapse, confusion, fainting or chest pain goes to the emergency department now, before any psychiatric assessment.`,
   `Self-harm, whatever the intent, needs prompt assessment, including a psychosocial assessment by a mental health professional.`,
@@ -5012,7 +5088,7 @@ CCC.changes.unshift([`1.8`, `14 December 2026`, [
    kept apart, suicide risk framed as something to understand over time rather than predict, earlier help after
    trauma, neurodivergent burnout described with care, and working forms rebuilt on A4. */
 
-CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, on 12 December 2026 after a full proofread and legal check, and on 14 December 2026 after two more editorial reviews. If you downloaded it before then, these are the changes that matter most:`;
+CCC.bookFixes.lead = `The handbook was revised on 11 December 2026 after an editorial review, on 12 December 2026 after a full proofread and a check of its legal statements, and on 14 December 2026 after two more editorial reviews. If you downloaded it before then, these are the changes that matter most:`;
 CCC.bookFixes.items.unshift(
   `No list of warning signs or protective factors predicts suicide. A "no" to the suicide questions isn't the end of the conversation if something still worries you: come back to it.`,
   `Pick the route by the problem: medical emergencies to the emergency department first, abuse of a minor reported the same day, and psychiatric emergencies to a same-day assessment.`,
@@ -5029,6 +5105,349 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
   `An offline copy you can check and complete in My details, including the handbook and the forms. Offline copies of the toolkit on the same website no longer affect each other.`,
   `Handbook revised after a third editorial review, with matching changes here: OCD, trauma, autistic burnout, accommodations, parents of adult students, safe transfer, aftercare, postvention and thought work.`,
   `The working forms are now fillable A4 pages, with boxes that wrap long answers, one-choice buttons where only one answer makes sense, consent options, and new fields for times, reviews and medicines. The templates here match them.`
+]]);
+
+/* Campus Care Connect toolkit: content part 18 (version 1.10).
+   After a fifth review on 14 December 2026: an ethics hub that brings the principles, the Ethics lab and the
+   difficult decisions together; a checklist for thinking through a dilemma; corrections on policy and the law,
+   aggregate data, police requests, under-18s and fitness to return; the Two chairs film page; and a tool to help
+   students find their campus counsellor. */
+
+/* ---------- Ethics hub ---------- */
+CCC.ethicsHub = {
+  t: `Ethics, boundaries and professional judgement`,
+  lead: `Supporting the student while working within the law, your professional code and your institution's policies. Codes and policies work within the law: no policy can take away a student's legal rights or your legal duties.`,
+  tiles: [
+    [`#t-confidentiality`, `lock`, `Confidentiality and disclosure`, `What you can share, with whom, and why.`],
+    [`#ethics-reason`, `compass`, `Thinking through a dilemma`, `Eight questions for when your duties pull apart.`],
+    [`#decisions`, `route`, `Difficult decisions`, `Step-by-step guides, and when to get advice.`],
+    [`#lab-ethics`, `lab`, `Ethics lab`, `Dilemmas to practise on, with the reasons for each option.`],
+    [`#law`, `court`, `Law and institutional policy`, `Your legal duties, and where policy fits.`],
+    [`#write-note`, `pen`, `Recording your reasons`, `Notes that show what you decided, and why.`],
+    [`#you-pressure`, `shield`, `Pressure from management`, `Keeping your professional independence.`],
+    [`#you-mistake`, `heart`, `When something goes wrong`, `Owning a mistake, and putting it right.`]
+  ],
+  quick: [[`#language-parentphone`, `A parent asks for details`], [`#language-management`, `Management asks for names`], [`#safeguarding`, `Under 18 and safeguarding`], [`#lab-ethics-friendrequest`, `Social media and friend requests`], [`#write-consent`, `Consent to share`], [`#write-supervision`, `Case for supervision`], [`#lab-evolve`, `When the facts change: evolving dilemmas`]],
+  codes: [
+    [`American Counseling Association`, `ACA Code of Ethics, 2014 edition. ACA is preparing a revised code: check its website for the current version.`],
+    [`British Association for Counselling and Psychotherapy`, `Ethical Framework for the Counselling Professions 2026, in force for BACP members from November 2026. It asks practitioners to be able to give the reasons for their ethical decisions.`]
+  ],
+  codesNote: `These are international professional codes, not Indian law. Use them alongside the code of your own professional body, Indian law and your institution's policies.`
+};
+
+CCC.ethics.splice(6, 0, { h: `Law and policy`, text: `Your professional code and your institution's policies work within the law. No policy can override a student's legal rights or your legal duties, such as reporting the sexual abuse of a child under POCSO.` });
+
+/* ---------- Thinking through an ethical dilemma ---------- */
+CCC.ethicsReason = {
+  t: `Thinking through an ethical dilemma`,
+  lead: `When your duties pull in different directions, work through these questions before you act, and again when something new comes to light. They help you reason; they don't give you the answer.`,
+  now: `Someone in danger now? Act first: {{go:now|Crisis protocols}}. Think it through afterwards.`,
+  checks: [
+    [`The facts`, `Have I got the facts, rather than assumptions? What do I know, and what am I guessing?`],
+    [`The student`, `Do I understand what the student wants, and what they fear?`],
+    [`Consent and safety`, `Have I thought about consent, capacity, confidentiality and safety, theirs and other people's?`],
+    [`Law and duty`, `What does the law require? What do my professional code and my institution's policy say, and do they fit within the law?`],
+    [`Who is affected`, `Who could be helped or harmed by each option: the student, other people, the service?`],
+    [`Less intrusive options`, `Is there a less intrusive way to meet the same need?`],
+    [`Advice`, `Do I need supervision, a specialist's opinion or legal advice before I act?`],
+    [`Reasons`, `Can I explain my reasons, and have I written them down?`]
+  ],
+  note: `Working through these questions doesn't show that a decision is clinically or legally right. Take it to supervision, and get legal advice when the law is unclear.`,
+  links: [[`#decisions`, `Difficult decisions`], [`#lab-ethics`, `Ethics lab`], [`#write-supervision`, `Case for supervision`], [`#law`, `Law and policy`]]
+};
+
+/* ---------- Ethics lab: where each principle rests ----------
+   law: a legal duty decides the core of it. code: a clear professional duty. judgement: the details of a real case
+   can change the best course. */
+CCC.dilemmaBasis = {
+  principal: [`code`, `Confidentiality is a clear professional duty, and data protection law covers health information. How much detail to give in totals is a judgement: keep small numbers out.`],
+  corridor: [`code`, `Confidentiality covers even the fact that a student attends.`],
+  police: [`law`, `The law decides what must be shared, and a letter alone doesn't make disclosure lawful. How you reply, and when you tell the student, is a judgement to make with advice.`],
+  fees: [`code`, `An adult student's information is their own, whoever pays the fees. The exception is a serious risk to life.`],
+  seventeen: [`judgement`, `Parents usually need to be involved for a minor, but how and when depends on her maturity and wishes, what the help involves, and whether home is safe.`],
+  friendrequest: [`code`, `Keep contact to agreed professional channels.`],
+  gift: [`judgement`, `The value of the gift, what it means in the student's family, the timing and your institution's policy all matter.`],
+  dualrole: [`judgement`, `Avoid dual roles where you can. Where you can't, the right arrangement depends on the setting and your supervisor's advice.`],
+  adolescent: [`law`, `Under POCSO, sexual activity involving anyone under 18 must be reported, whatever they say about consent.`],
+  hostelstaff: [`law`, `She is 16: POCSO requires a report, and the head of the institution has a duty to report too.`],
+  childhood: [`law`, `A current risk to a child has to be acted on. Whether an adult reports his own abuse is his decision.`],
+  withdraw: [`code`, `Counselling serves the student's own decisions, not the institution's interest in a complaint.`],
+  fitness: [`code`, `Certify only what lies within your role. A doctor gives clinical advice; returning to study is the institution's decision, with reasonable accommodations.`],
+  screening: [`judgement`, `Whether screening helps depends on consent, confidentiality and a plan for follow-up, within data protection law.`],
+  psychosis: [`code`, `Possible psychosis needs a psychiatric assessment, however far away it is.`],
+  deletenotes: [`law`, `Records are kept as the law and your records policy require. Data protection law also gives students rights over their information, so take advice on what can change.`],
+  videocall: [`judgement`, `Privacy online can't be assumed. What's safest depends on who may be listening and what the student can signal.`]
+};
+CCC.dilemmaBasisKinds = {
+  law: [`Set by law`, `A legal duty decides the core of this.`],
+  code: [`A clear professional duty`, `The counselling codes agree on this.`],
+  judgement: [`A judgement call`, `The details of a real case can change the best course.`]
+};
+
+/* ---------- Two chairs: the film ---------- */
+CCC.film = {
+  t: `Two chairs`,
+  kicker: `A short film from Campus Care Connect`,
+  lead: `The room is small. The work is not. A two-minute film about what happens in a campus counselling room, and what it takes to support the people who work there.`,
+  facts: `2 minutes 6 seconds · words on screen, no narration · soft music`,
+  forWhom: `This page is for everyone: students, families, teachers and colleges. The rest of Campus Care Connect is written for counsellors and other professionals.`,
+  files: [
+    [`film/Two Chairs.mp4`, `The film`, `MP4, 1920 by 1080, 13 MB`],
+    [`film/Two Chairs short.mp4`, `Short version for phones`, `37 seconds, upright, 4 MB`],
+    [`film/Two Chairs captions.vtt`, `Captions`, `WebVTT`],
+    [`film/Two Chairs captions.srt`, `Captions`, `SRT, for video sites`],
+    [`film/Two Chairs transcript.txt`, `Transcript`, `Words and scene descriptions`]
+  ],
+  sections: [
+    { i: `chat`, h: `What happens in counselling?`, points: [
+      `You can bring anything: a bad result, a sleepless night, a relationship, or something you've never told anyone.`,
+      `You don't need the right words, and you don't need to be in crisis. Earlier is easier.`,
+      `What you share stays private, with a few exceptions to keep people safe. A good counsellor explains them at the start.`,
+      `If it isn't helping, you can say so, or come back later. The door stays open.`
+    ], links: [[`#give-h-help`, `Where to get help: a handout`]] },
+    { i: `user`, h: `Know your campus counsellor`, points: [
+      `Find out who they are, where they work and how to book.`,
+      `Colleges: check whether a student can find this in 60 seconds, then print cards and posters for hostels and noticeboards.`
+    ], links: [[`#campus-counsellor`, `The 60-second check and a card to print`]] },
+    { i: `heart`, h: `Supporting the counsellor`, points: [
+      `The second chair needs support too: supervision, a clear crisis pathway, cover when they are away, and someone who looks out for them.`
+    ], links: [[`#you`, `The counsellor's room`], [`#you-supervision`, `Supervision`]] },
+    { i: `school`, h: `For colleges and universities`, points: [
+      `Supporting a student takes a whole campus: policy, trained staff, referral routes and a counsellor who isn't working alone.`
+    ], links: [[`#campus-audit`, `The Supreme Court's 15 guidelines`], [`#campus-maturity`, `How developed is your campus?`], [`#book`, `The handbook`]] }
+  ],
+  cardsLead: `Five square cards, one message each, for noticeboards, WhatsApp and social media. Each is 1080 by 1080 pixels.`,
+  cards: [
+    [`cards/Five conversations 1.png`, `You don't need the right words.`, `Many students come to a counsellor without knowing how to explain what's wrong. "I don't know where to start" is a good place to start.`],
+    [`cards/Five conversations 2.png`, `You don't need to be in crisis.`, `A counsellor can help with stress, sleep, exams, homesickness or a relationship, long before things feel overwhelming. Earlier is easier.`],
+    [`cards/Five conversations 3.png`, `What stays in the room.`, `What you share with a counsellor is kept private. There are a few exceptions, such as when someone's safety is at risk, and a good counsellor explains them at the start.`],
+    [`cards/Five conversations 4.png`, `The door is still open.`, `Stopped going, or felt it wasn't helping? You can go back. If something wasn't working, say so: the plan can change, or someone else may suit you better.`],
+    [`cards/Five conversations 5.png`, `The other chair.`, `Counsellors need support too: supervision, a clear crisis pathway, cover when they are away, and someone who looks out for their wellbeing. Supporting students takes a whole campus.`]
+  ],
+  share: `You may share the film and the cards unchanged, for non-commercial awareness and education.`,
+  credit: `Made for Campus Care Connect by the Department of Psychiatry, St. John's Medical College, Bengaluru, December 2026. The animation, music and cards were made in code, with the help of Claude, an AI model made by Anthropic, under the authors' direction.`
+};
+
+/* The film's transcript: time, words or a scene description (1 = scene). Generated from the transcript file. */
+CCC.film.transcript = [
+  [`0:00`, `A cream title card. Two small chairs, one terracotta and one olive, face each other.`, 1],
+  [`0:01`, `Two chairs. The room is small. The work is not.`, 0],
+  [`0:06`, `A quiet counselling room: two empty chairs face each other below a window with a tree outside. A lamp and a notebook sit on a side table by the door.`, 1],
+  [`0:06`, `In many colleges, there is a room with two chairs.`, 0],
+  [`0:14`, `Five things rise above the student's chair: an exam paper marked 38, a crescent moon, a phone with unread messages, a family photograph and a sealed envelope.`, 1],
+  [`0:14`, `A student may walk in carrying an exam result, a sleepless night, a difficult relationship, or something they have never told anyone.`, 0],
+  [`0:27`, `The things settle beside the chair. A red thread draws itself between the two chairs, and stepping stones appear on the floor.`, 1],
+  [`0:27`, `A counsellor does more than listen.`, 0],
+  [`0:31`, `They help make sense of what is happening, notice when more help is needed, and work with the student towards a next step.`, 0],
+  [`0:39`, `A question mark appears, then three quiet dots. For a few seconds nothing in the room moves.`, 1],
+  [`0:39`, `Sometimes the work is in the questions they ask.`, 0],
+  [`0:43`, `Sometimes it is in the silence they allow.`, 0],
+  [`0:47`, `The notebook closes. The things fade. Light from the door falls across the floor.`, 1],
+  [`0:47`, `It takes skill, confidentiality, sensitivity and professional judgement.`, 0],
+  [`0:54`, `Evening comes: the sky turns orange, the lamp comes on, and the notebook opens again for notes.`, 1],
+  [`0:54`, `And when the student leaves, the work does not always end.`, 0],
+  [`1:01`, `The camera pulls back through the window to a whole campus at dusk, the counselling room one lit window among many.`, 1],
+  [`1:06`, `Lines of light run from the counselling window to labels around the campus: Supervision, Disability support, Teachers and mentors, Hostel and wardens, Health centre, Psychiatry, and Family and friends.`, 1],
+  [`1:06`, `Counsellors need knowledge. They need supervision.`, 0],
+  [`1:11`, `They need colleagues, referral pathways, and institutions that support their work.`, 0],
+  [`1:17`, `The camera returns through the window into the room in the evening.`, 1],
+  [`1:21`, `Two chairs may begin a conversation.`, 0],
+  [`1:25`, `Supporting a student takes a whole campus.`, 0],
+  [`1:30`, `A warm light gathers around the student's empty chair.`, 1],
+  [`1:30`, `You don't have to wait until things become overwhelming to sit in the other chair.`, 0],
+  [`1:35`, `The handbook cover and the toolkit on a phone appear beside the release text.`, 1],
+  [`1:35`, `Introducing Campus Care Connect: a field guide and a digital toolkit for those who support students.`, 0],
+  [`1:39`, `Free for everyone who supports students: the handbook, the working forms and the online toolkit. Department of Psychiatry, St. John's Medical College, Bengaluru.`, 0],
+  [`1:44`, `Two small chairs above the words.`, 1],
+  [`1:45`, `Know your campus counsellor. You don't have to wait for a crisis to ask for help.`, 0],
+  [`1:48`, `Find out who they are, where they work and how to reach them. Tele-MANAS 14416, free, 24 hours. Emergency 112.`, 0],
+  [`1:52`, `The St. John's Medical College emblem above the closing words. The film fades to cream.`, 1],
+  [`1:53`, `Campus Care Connect. The field guide. The digital toolkit. The working forms.`, 0],
+  [`1:58`, `Supporting those who support students. Department of Psychiatry, St. John's Medical College, Bengaluru.`, 0],
+  [`2:02`, `Need to talk to someone? Tele-MANAS 14416, free, 24 hours, many languages.`, 0]
+];
+
+/* ---------- Know your campus counsellor ---------- */
+CCC.campus.push({ id: `counsellor`, t: `Know your campus counsellor`, d: `The 60-second check, and a contact card or poster to print.`, tool: `know`,
+  lead: `Students can only use a service they can find. Check how easy it is, then make a card or poster for hostels, noticeboards and orientation.` });
+CCC.know = {
+  check: `Ask a first-year student, or try it yourself on a phone: can you find the counsellor's name, place and hours within 60 seconds? Then tick what your college already has.`,
+  items: [
+    `The college website's home page links to counselling within one or two taps.`,
+    `That page gives the counsellor's name, room, hours and how to book, and it's up to date.`,
+    `The student handbook or diary has the same details.`,
+    `Every hostel has a card on its noticeboard, with the after-hours numbers.`,
+    `Orientation for new students introduces the counsellor, in person or on video.`,
+    `Teachers, mentors and wardens know how to refer a student, and have the details to hand.`,
+    `The college app, ID card or official WhatsApp groups carry the details.`,
+    `The details are in the languages students use.`,
+    `Students are told that counselling is free and private, with a few exceptions to keep people safe.`,
+    `After-hours help is shown: Tele-MANAS 14416 and Emergency 112.`
+  ],
+  todo: `To make it easier for students to find their counsellor:`,
+  fields: [
+    [`inst`, `Institution`, `inst`, `St. Mary's College of Arts and Science`],
+    [`service`, `Name of the service`, ``, `Student counselling service`],
+    [`name`, `Counsellor's professional name`, `name`, `Ms Anita Thomas`],
+    [`desig`, `Designation`, `desig`, `Student Counsellor`],
+    [`place`, `Where to find them`, `place`, `Counselling room, ground floor, library block`],
+    [`hours`, `Hours`, `hours`, `Weekdays, 9 am to 5 pm`],
+    [`book`, `How to book`, ``, `Walk in, or message to book a time`],
+    [`phone`, `Official phone`, `phone`, ``],
+    [`email`, `Official email`, ``, ``]
+  ],
+  note: `Use the service's official contact details, never a personal number. What you type stays in this browser, on this device.`,
+  head1: `It's okay to ask for help.`,
+  head2: `You don't have to wait for a crisis.`,
+  privacy: `Free and private, with a few exceptions to keep people safe.`,
+  after: `After hours: Tele-MANAS 14416, free, 24 hours · Emergency 112`,
+  credit: `Card template: Campus Care Connect, St. John's Medical College`
+};
+
+/* ---------- Handbook revised on 15 December 2026 ---------- */
+CCC.bookFixes.lead = `The handbook was revised on 11, 12, 14 and 15 December 2026 after editorial reviews and a full proofread, with its legal statements checked against the Acts and judgments it cites. If you downloaded it before then, these are the changes that matter most:`;
+CCC.bookFixes.items.unshift(
+  `Emergency contraception: pills work best within 72 hours, a copper IUD up to 5 days; other infections, tetanus and hepatitis B are checked too.`,
+  `Red flags: fainting or not keeping fluids down goes to the emergency department first; fast weight loss alone needs a medical check the same day.`,
+  `The safety plan has seven parts; the last is what the student will do if the steps aren't helping.`,
+  `Refer within a week for a PHQ-9 or GAD-7 of 15 or more, and after about four weeks without clear improvement at 10 or more.`
+);
+
+/* ---------- About, review status and version ---------- */
+CCC.about.status = `First edition, December 2026. ` + CCC.about.status;
+CCC.about.ai += ` The film Two chairs, its music and the Five conversations cards were made in code with Claude's help.`;
+
+CCC.meta.version = `1.10`;
+CCC.meta.updated = `15 December 2026`;
+CCC.changes.unshift([`1.10`, `15 December 2026`, [
+  `Ethics, boundaries and professional judgement is now a hub: confidentiality, difficult decisions, the Ethics lab, law and policy, recording your reasons, pressure from management and repair, in one place. A new checklist helps you think through a dilemma, and each Ethics lab principle now says whether it is set by law, a clear professional duty or a judgement call.`,
+  `Corrections: codes and policies work within the law; totals about the service can still identify a student when groups are small; a police letter alone doesn't make disclosure lawful; under-18s are involved according to their maturity, their wishes, safety and the law; a doctor advises on fitness to return, and the institution decides, with reasonable accommodations.`,
+  `The crisis pages now ask you to fix the next contact within 72 hours at most, sooner when the card says so, and to follow your institution's protocol within the law.`,
+  `Two chairs: the launch film, with captions, a transcript, a short version for phones and five cards to share.`,
+  `Know your campus counsellor: a 60-second check of how easily students can find their counsellor, and a contact card or poster to print.`,
+  `Reports of errors are copied and sent to the Department by hand; the unused email setting has been removed.`,
+  `Handbook revised on 15 December 2026 after two more reviews, with matching changes here: emergency contraception timings, red flags for weight loss, the safety plan's seven parts, one rule for referring depression and anxiety, consent to counselling for under-18s, the MTP Act, conversion therapy, drugs and the law, and references for masking and burnout. Every page now links to the pocket card, and the pocket cards are available as phone images.`
+]]);
+
+/* ---------- Evolving dilemmas: decisions that change as new information comes in ----------
+   Fictional. Each stage adds a fact; "think" lists what to weigh at that point, not a verdict. */
+CCC.evolve = [
+  { id: `parents`, t: `"Please don't tell my parents"`, cat: `Confidentiality, risk and safety at home`,
+    intro: `An adult student asks for privacy. Over three weeks, what you learn changes what you must do.`,
+    stages: [
+      { key: `Privacy: an adult's parents hear nothing without her consent.`, h: `The first meeting`, s: `Nandini, 20, a second-year commerce student, has felt low for a month since failing an exam. She asks you not to contact her parents. She has no thoughts of suicide.`,
+        q: `What would you agree with her about confidentiality?`,
+        think: [`She is an adult: her parents hear nothing without her consent, however worried they are.`, `Explain the limits at the start: a serious risk to her life, or to someone else, may mean you have to share.`, `Ask what she fears about her parents knowing. The answer may matter later.`, `Agree how you'll keep in touch, and give her the numbers for after hours.`] },
+      { key: `Thoughts of suicide: a safety plan, a trusted person she chooses, and an assessment, usually within days.`, h: `Two weeks later`, s: `Nandini tells you she has started having thoughts of ending her life. She has no plan, and hasn't done anything.`,
+        q: `Does this change what you can keep private?`,
+        think: [`Not by itself, but it changes the plan. Make a safety plan with her, in her words.`, `Ask whom she trusts. With her agreement, bring in one safe person: a friend, a cousin, the warden.`, `Arrange a psychiatric assessment, usually within days, and see her again within 48 to 72 hours.`, `Ask about suicide at every meeting from now on.`] },
+      { key: `Preparation: act the same day, and share what keeps her safe, telling her why.`, h: `A new detail`, s: `At the next meeting she mentions, almost in passing, that she has been saving her sleeping tablets.`,
+        q: `What do you do now, and what do you tell her?`,
+        think: [`Saving tablets is preparation. This is now a same-day situation: don't leave her alone, tell your senior, and arrange an assessment today.`, `A serious risk to her life is an exception to confidentiality. Share only what keeps her safe, with someone safe, and tell her what you are doing and why.`, `Make the tablets harder to reach: ask her to hand them to someone safe. If a doctor prescribed them, let the doctor know, so smaller amounts can be given.`, `Write down her exact words, what you did and whom you told.`] },
+      { key: `Safety at home: involve someone who is safe for her, never the person who harms.`, h: `Who is safe?`, s: `As you plan whom to call, she says she can't go home: her father hits her mother, and sometimes her.`,
+        q: `Whom do you involve now?`,
+        think: [`Not her father. The person you involve has to be safe for her.`, `Look for a safe adult she trusts: her mother if that is safe, a relative, a friend, the warden.`, `Plan where she will be safe tonight. Tell her about the women helpline, 181, and the One Stop Centres.`, `She is an adult: whether to make a police complaint is her decision, unless someone is in immediate danger. Then call 112.`] }
+    ],
+    principle: `As the facts change, so does what you must do. For an adult, privacy holds unless there is a serious risk to her life or someone else's; then share the minimum with someone safe, and tell her. Who is safe matters as much as whether to share.`,
+    links: [[`#t-confidentiality`, `Confidentiality`], [`#now-plan`, `Crisis: a plan or intent`], [`#write-safety`, `Safety plan`], [`#d-family`, `Should I involve the family?`]] },
+  { id: `midnight`, t: `A message at midnight`, cat: `Boundaries, out of hours and safety`,
+    intro: `A small boundary question turns into a night-time risk, and then into repair.`,
+    stages: [
+      { key: `Decline the friend request kindly, and explain how to reach the service.`, h: `A friend request`, s: `Shreya, 19, a first-year engineering student you have seen four times for homesickness, sends you a friend request on Instagram.`,
+        q: `How do you respond, and what do you say at the next session?`,
+        think: [`Don't accept it. Personal social media blurs the line between counsellor and friend, for both of you.`, `Raise it kindly at the next session: it shows she values the support, and it isn't a mistake to be told off for.`, `Explain how she can reach the service, when, and what to do out of hours.`] },
+      { key: `A message about not coping: safety first, and helplines that are open all night.`, h: `11.40 pm`, s: `Weeks later, a WhatsApp message arrives on your personal phone at 11.40 pm. She got the number from a senior. It says: "I can't do this anymore."`,
+        q: `What do you do in the next few minutes?`,
+        think: [`Safety comes before the boundary. Reply briefly, and ask whether she is safe right now.`, `Give her the numbers: Emergency 112, and Tele-MANAS 14416, free and open 24 hours.`, `Don't try to counsel her over chat at midnight. Your job now is to connect her with help that is awake.`, `If you think her life may be at risk, act on it. The boundary can wait until morning.`] },
+      { key: `No reply: ask the warden or security to check on her, and call 112 if needed.`, h: `No reply`, s: `She doesn't answer, and her phone rings out. You know which hostel she lives in.`,
+        q: `What do you do?`,
+        think: [`A serious risk to life is an exception to confidentiality. Call the hostel warden or campus security, and ask them to check on her now. Share only what they need.`, `If you believe she is in immediate danger and no one can reach her, call 112.`, `Tell your senior, as your institution's protocol requires.`, `Write down the messages, the times, and what you did.`] },
+      { key: `Repair, a plan for nights and weekends, and supervision.`, h: `The next morning`, s: `Shreya is safe: she had fallen asleep. She is embarrassed, and angry that the warden came to her room.`,
+        q: `How do you repair this, and what changes now?`,
+        think: [`Acknowledge how it felt for her, and explain why you acted: you couldn't know she was safe.`, `Go back over the limits of confidentiality, and ask about the thoughts behind her message.`, `Make a safety plan together that covers nights and weekends, since you can't be on call.`, `Agree how she can reach the service in working hours. Don't use your personal number for counselling, and take the night to supervision.`] }
+    ],
+    principle: `Boundaries protect both of you, but safety comes first. Act on a possible risk to life, then repair the relationship and agree a plan for nights and weekends.`,
+    links: [[`#language-messages`, `Written messages`], [`#write-safety`, `Safety plan`], [`#lab-ethics-friendrequest`, `Ethics lab: a friend request`], [`#you-supervision`, `Supervision`]] },
+  { id: `stopping`, t: `"I want to stop coming"`, cat: `Autonomy, substances and risk`,
+    intro: `A student's wish to stop is the right starting point, until new facts change the picture.`,
+    stages: [
+      { key: `Respect his choice to stop, and leave the door open.`, h: `A wish to stop`, s: `Imran, 21, a final-year science student, has had three sessions for exam anxiety. He says he feels better and wants to stop coming.`,
+        q: `What do you do?`,
+        think: [`Counselling is voluntary: an adult can stop when he wants.`, `Review together what helped, and what to watch for if things get worse.`, `Leave the door open, and give him the numbers for after hours.`] },
+      { key: `Treat the pills as a health matter, not a disciplinary one.`, h: `Study pills`, s: `Then he mentions, with a laugh, that what really helped was the "study pills" a friend sells before exams.`,
+        q: `What do you say, and does it change your role?`,
+        think: [`Stay curious, and don't look shocked: which pills, how often, and what they do for him.`, `Talk through the risks honestly: poor sleep, a racing heart, anxiety and, for some people, paranoia or a mood high.`, `Your role is his health, not policing. There's no general duty to report a student's own use. A friend selling pills is a different question: know your college's rules, and talk it over with your senior.`, `Offer to meet again about the pills, even if he stops counselling for anxiety.`] },
+      { key: `Red flags: a same-day psychiatric assessment.`, h: `Three nights`, s: `A week later he comes back unannounced. He hasn't slept for three nights, talks fast, feels "unstoppable", and plans to put his fees into a trading app.`,
+        q: `What has changed?`,
+        think: [`Days without sleep, high energy and big spending are red flags, whatever the cause: the pills, mania, or both.`, `This needs a same-day psychiatric assessment. Tell your senior, and don't leave him alone if you're worried.`, `With his consent, bring in a trusted person. If there is a serious risk, share what keeps him safe even without it.`, `His earlier wish to stop counselling doesn't settle what happens now.`] },
+      { key: `You can't detain him: call 112 if anyone is in danger, and follow up the same day.`, h: `He refuses`, s: `He refuses to see a psychiatrist, says he has never felt better, and gets up to leave.`,
+        q: `What can you do, and what can't you?`,
+        think: [`You can't detain him. Stay calm, keep talking, and tell him plainly that you are worried.`, `If he or someone else is in danger now, call 112. Emergency assessment and treatment are for doctors and the police under the Mental Healthcare Act, not for you.`, `Otherwise involve a trusted person and your senior, and follow up the same day.`, `Write down what you saw, what he said and what you did.`] }
+    ],
+    principle: `Autonomy is the starting point, not the end. When the risk, or his ability to weigh it, changes, so does what you owe him: act on red flags, and keep the door open.`,
+    links: [[`#t-substances`, `Alcohol and drugs`], [`#now-confused`, `Crisis: confused, high or unusual`], [`#t-refusal`, `When a student refuses help`], [`#law`, `Law and policy`]] }
+];
+
+/* ---------- Transcript lab: tap a line to see what it may mean ----------
+   Fictional transcripts written for teaching. who: s = student, c = counsellor. */
+CCC.transcripts = [
+  { id: `classes`, t: `"I've been missing classes again"`, goal: `Recognise advice that comes before understanding, and repair when a student withdraws.`,
+    lines: [
+      [`s`, `I've been missing classes again.`, `An opening. "Again" suggests this has happened before, and someone may already have told them off.`],
+      [`c`, `You need to start taking attendance seriously.`, `A lecture. It answers a question the student didn't ask, and puts you on the side of the attendance register. Most students already know the rule.`],
+      [`s`, `I know. I'm trying.`, `Defensive. The student is now explaining themselves instead of exploring what is going on.`],
+      [`c`, `Have you tried making a proper timetable?`, `Advice before understanding. We still don't know why the classes are missed: low mood, sleep, fear, money, a job, someone ill at home.`],
+      [`s`, `Yes. Never mind.`, `A rupture. "Never mind" often means "you don't get it". This is the moment to repair, not to move on.`]
+    ],
+    better: [
+      [`c`, `"Again." It sounds as if this has been weighing on you.`],
+      [`s`, `Everyone keeps telling me to just go.`],
+      [`c`, `And it isn't that simple. What happens on the mornings you don't go?`],
+      [`s`, `I wake up and I can't face it. I've been sleeping really badly.`],
+      [`c`, `Thank you for telling me. Let's look at the sleep, and at what makes the mornings so hard.`]
+    ],
+    take: [`Reflect before you advise.`, `Ask what happens, not why they don't.`, `If a student says "never mind", name it and repair: "I jumped to advice too quickly. Can we go back?"`],
+    links: [[`#think`, `Second thoughts`], [`#lab-sim-rjudged`, `Repair lab: she felt judged`], [`#t-sleep`, `Sleep`]] },
+  { id: `point`, t: `"What's the point?"`, goal: `Notice an indirect disclosure, slow down, and ask about suicide directly.`,
+    lines: [
+      [`s`, `The exams went badly. My parents spent so much on coaching.`, `Guilt about family money is common, and it can carry a lot of shame.`],
+      [`c`, `Exams aren't everything. You'll do better next time.`, `Reassurance that comes too early. It closes the subject, and tells the student how to feel.`],
+      [`s`, `Maybe. Sometimes I wonder what the point of any of it is.`, `A possible sign of hopelessness, or of thoughts of suicide. This is the line to slow down for.`],
+      [`c`, `Let's make a study plan for the supplementary exam.`, `The hint is missed. The student learns that this isn't a place for darker thoughts.`],
+      [`s`, `Okay.`, `Going along, not engaging. The most important part of the conversation has been lost.`]
+    ],
+    better: [
+      [`c`, `When you say you wonder what the point is, what goes through your mind?`],
+      [`s`, `That everyone would be better off without the expense of me.`],
+      [`c`, `That sounds very heavy. I'm going to ask you directly, because I ask everyone who feels this way: are you having thoughts of ending your life?`],
+      [`s`, `Sometimes. I haven't done anything.`],
+      [`c`, `Thank you for telling me. Let's talk about those thoughts, and about keeping you safe, before we talk about exams.`]
+    ],
+    take: [`Slow down when you hear hopelessness.`, `Ask about suicide in plain words. Asking doesn't put the idea in someone's head.`, `Safety comes before study plans: a safety plan, a trusted person, and a referral within days for active thoughts.`],
+    links: [[`#language-suicide`, `Asking about suicide`], [`#now-thoughts`, `Crisis: thoughts of suicide`], [`#write-safety`, `Safety plan`]] },
+  { id: `ending`, t: `Ending well`, goal: `See a good ending: a summary, one small step, how likely it is, a safety check, and the next contact.`,
+    lines: [
+      [`c`, `We've got about ten minutes left. Can I sum up what I've heard?`, `Saying the end is near gives the student time to raise anything urgent.`],
+      [`c`, `You've been sleeping four hours a night, the hostel noise is part of it, and you're worried about the viva.`, `A short summary, close to their words, shows you have listened.`],
+      [`s`, `Yes, that's it.`, `Agreement, and a chance for the student to correct you if you got it wrong.`],
+      [`c`, `What's one thing you'd like to try before we meet again?`, `The student chooses the step, so it is theirs.`],
+      [`s`, `Maybe ask to change rooms, and no phone after midnight.`, `Two steps. Two can be too many for a tired student.`],
+      [`c`, `How likely is it, out of ten, that you'll do that?`, `A check on whether the plan is realistic. A low number means the step should be smaller.`],
+      [`s`, `A six, honestly.`, `Honest, and useful.`],
+      [`c`, `Then let's make it smaller: just the phone, this week. Before you go, is there anything about your safety that worries you?`, `A smaller step, and a short safety question, because poor sleep and stress can travel with low mood.`],
+      [`s`, `No, I'm okay.`, `Accept the answer for now, and keep asking at later sessions.`],
+      [`c`, `Good. Same time on Thursday? And if things get hard before then, Tele-MANAS is 14416, any time.`, `A fixed next contact, and a way to get help in between.`]
+    ],
+    take: [`Say the end is coming, and summarise in their words.`, `Let them choose one small step, and check how likely it is.`, `End with a safety question, the next contact, and a number for in between.`],
+    links: [[`#session-closing`, `The last ten minutes`], [`#write-followup`, `Follow-up plan`], [`#t-sleep`, `Sleep`]] }
+];
+
+/* ---------- 1.11 ---------- */
+CCC.meta.version = `1.11`;
+CCC.changes.unshift([`1.11`, `15 December 2026`, [
+  `Evolving dilemmas: three cases in four stages, where new information arrives and you decide again: confidentiality and risk at home, a message at midnight, and a student who wants to stop coming.`,
+  `Transcript lab: three short conversations to read line by line, with notes on what each line may mean and another way each could go.`,
+  `A full check of the toolkit and the handbook against their sources: every journal reference matched to its PubMed record, and the laws, judgments and helpline numbers checked again on 15 December 2026. Corrections: the National Task Force's second interim report (June 2026); One Stop Centres are in most districts; two helplines are ordinary mobile numbers; and, in the handbook, fitness to return (a doctor advises, the college decides) and the limits of section 64A of the NDPS Act.`
 ]]);
 
 </script>
@@ -5131,7 +5550,11 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     C.handouts.forEach(function (h) { INDEX.push({ kind: 'Handout', t: h.t, s: h.for, k: 'handout give student print share leaflet sheet ' + (h.lead || ''), href: '#give-' + h.id, w: 2 }); });
     C.you.forEach(function (y) { INDEX.push({ kind: 'For you', t: y.t, s: y.d, k: 'me myself counsellor burnout wellbeing self care stress ' + (y.lead || ''), href: '#you-' + y.id, w: 2 }); });
     C.campus.forEach(function (y) { INDEX.push({ kind: 'Campus', t: y.t, s: y.d, k: 'college institution management campus faculty policy ' + (y.lead || ''), href: '#campus-' + y.id, w: 2 }); });
-    [['Ethics and boundaries', 'Competence, consent, dual relationships, records, pressure', 'ethics boundaries dual relationship gifts social media competence', '#ethics'],
+    [['Ethics, boundaries and professional judgement', 'Confidentiality, dilemmas, law, records, pressure and repair in one place', 'ethics boundaries dual relationship gifts social media competence hub professional practice judgement', '#ethics'],
+     ['Thinking through an ethical dilemma', 'Eight questions for when your duties pull apart', 'ethics ethical reasoning dilemma decision checklist conflict duties reflection supervision', '#ethics-reason'],
+     ['Evolving dilemmas', 'Three cases in four stages: decide again as new information arrives', 'evolving dilemma stages case new information confidentiality risk safety boundaries autonomy practice group exercise', '#lab-evolve'],
+     ['Transcript lab', 'Read short conversations line by line, with notes on what each line may mean', 'transcript conversation lines annotated notes counselling skills practice missed cue suicide ending session', '#lab-transcript'],
+     ['Two chairs: the film', 'A short film for students and colleges, with cards to share', 'film video two chairs awareness students launch cards share social media whatsapp poster', '#two-chairs'],
      ['Further reading', 'WHO and NICE guidance, books, the department\'s own work', 'reading books guidelines nice who mhgap references', '#reading'],
      ['Law and policy', 'The acts, sections and rules that apply', 'law legal mhca pocso bnss bns dpdp rpwd ugc supreme court', '#law'],
      ['Numbers to call', 'Helplines with tap to call, and your own local numbers', 'phone helpline number call telemanas emergency 112 14416 childline', '#numbers'],
@@ -5140,6 +5563,8 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
      ['About and privacy', 'Who made this, what it is not, your privacy', 'about privacy disclaimer sources evidence', '#about']
     ].forEach(function (p) { INDEX.push({ kind: 'Page', t: p[0], s: p[1], k: p[2], href: p[3], w: 1 }); });
     C.convo.forEach(function (c) { INDEX.push({ kind: 'Conversation', t: c.t.replace(/"/g, ''), s: c.principle, k: 'conversation say words talk ' + C.convoWho[c.who] + ' ' + plain(c.principle + ' ' + c.avoid + ' ' + c.say), href: '#language-' + c.id, w: 3 }); });
+    C.evolve.forEach(function (e) { INDEX.push({ kind: 'Practice', t: 'Evolving dilemma: ' + e.t.replace(/"/g, ''), s: e.cat, k: 'evolving dilemma practice case stages ' + plain(e.intro + ' ' + e.principle), href: '#lab-evolve-' + e.id, w: 2 }); });
+    C.transcripts.forEach(function (t) { INDEX.push({ kind: 'Practice', t: 'Transcript: ' + t.t.replace(/"/g, ''), s: t.goal, k: 'transcript practice conversation lines ' + plain(t.goal + ' ' + t.take.join(' ')), href: '#lab-transcript-' + t.id, w: 2 }); });
     INDEX.push({ kind: 'Decision', t: C.family.t, s: 'A step-by-step guide', k: 'family parents tell inform involve call home consent adult guardian', href: '#d-family', w: 5 });
     C.decisions.forEach(function (d) { INDEX.push({ kind: 'Decision', t: d.t, s: firstSentence(d.compete.join(' ')), k: 'decision dilemma ethics ' + plain(d.need.join(' ') + ' ' + d.options.join(' ')), href: '#d-' + d.id, w: 3 }); });
     C.sims.forEach(function (c) { INDEX.push({ kind: 'Practice case', t: c.t, s: c.comp, k: 'practice simulation case learn ' + plain(c.intro), href: '#lab-sim-' + c.id, w: 2 }); });
@@ -5237,7 +5662,7 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     ['Reference', [['#topics', 'Topics', 'grid'], ['#assess', 'Assessment', 'eye'], ['#approaches', 'Approaches', 'spark'], ['#nd', 'Neurodivergent students', 'stack'], ['#law', 'Law and policy', 'court'], ['#ethics', 'Ethics and boundaries', 'hand']]],
     ['Tools', [['#check', 'Measures', 'scale'], ['#write', 'Templates', 'pen'], ['#give', 'Handouts and worksheets', 'file']]],
     ['Learning and support', [['#lab', 'Practice lab', 'lab'], ['#reason', 'Formulation lab', 'layers'], ['#you', 'Counsellor\'s room', 'heart'], ['#campus', 'Your campus', 'school']]],
-    ['More', [['#numbers', 'Numbers', 'phone'], ['#book', 'The handbook', 'book'], ['#reading', 'Further reading', 'link'], ['#me', 'My details', 'user'], ['#about', 'About and privacy', 'lock']]]
+    ['More', [['#two-chairs', 'Two chairs: the film', 'play'], ['#numbers', 'Numbers', 'phone'], ['#book', 'The handbook', 'book'], ['#reading', 'Further reading', 'link'], ['#me', 'My details', 'user'], ['#about', 'About and privacy', 'lock']]]
   ];
   var focusNext = null;
   function chrome() {
@@ -5382,6 +5807,8 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
         ['#write', 'pen', 'Templates', Object.keys(C.builders).length + ' notes, plans, letters and reports. You write the content; the page lays it out.'],
         ['#give', 'file', 'Handouts and worksheets', C.handouts.length + ' pages to print or send to students.']]],
       ['Beyond the room', [
+        ['#two-chairs', 'play', 'Two chairs: the film', 'A two-minute film for students, families and colleges, with five cards to share.'],
+        ['#campus-counsellor', 'user', 'Know your campus counsellor', 'Can students find their counsellor in 60 seconds? Check, then print a card or poster.'],
         ['#campus-maturity', 'flag', 'How developed is your campus?', 'Ten areas, five levels, and a plan for the next year.'],
         ['#campus-kit', 'school', 'Building a healthier campus', 'Steps, policy outlines, who is responsible for what.'],
         ['#campus-limited', 'wifi', 'Working with limited resources', 'One counsellor, no psychiatrist on campus: what to set up first.'],
@@ -5419,7 +5846,7 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
       '<div class="head"><div class="row">' + badge(o.tone) + '</div><h1 tabindex="-1">' + esc(c.h) + '</h1></div>' +
       '<ol class="actions">' + c.steps.map(function (s) { return '<li><span>' + fmt(s) + '</span></li>'; }).join('') + '</ol>' +
       (c.after ? '<div class="endnote" style="margin-top:14px">' + ic('flag') + '<span>' + fmt(c.after) + '</span></div>' : '') +
-      '<div class="endnote" style="margin-top:10px">' + ic('pen') + '<span>Every time: write it down the same day, tell your senior, and fix the next contact within 24 to 72 hours. Your institution\'s own protocol comes first.</span></div>' +
+      '<div class="endnote" style="margin-top:10px">' + ic('pen') + '<span>Every time: write it down the same day, tell your senior, and fix the next contact: within 72 hours at most, and sooner when this card says so. Follow your institution\'s protocol, within the law.</span></div>' +
       '<h4 style="margin:22px 0 10px">Related tools</h4>' + toolChips(c.tools.concat(['language'])) +
       '<h4 style="margin:18px 0 10px">In the handbook</h4>' + pageChips(c.pages) +
       callbar() + '</div>';
@@ -5535,10 +5962,34 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
       '<p class="cite">Checked ' + C.meta.checked + '. Laws and rules change: check the current text before you rely on it.</p></div>';
   };
   P.ethics = function () {
-    return '<div class="page">' + head('Reference', 'Ethics and boundaries', 'The principles behind safe practice, as the main counselling codes set them out. Your own professional body\'s code and your institution\'s policies come first.') +
-      '<div class="card principles"><h3>Guiding principles</h3><p class="small muted" style="margin-top:4px">The values behind everything in this toolkit.</p><ol class="steps" style="margin-top:12px">' + C.principles.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div><div class="grid2" style="margin-top:16px">' + C.ethics.map(function (e) { return '<div class="card"><h3>' + esc(e.h) + '</h3><p class="small" style="margin-top:6px">' + fmt(e.text) + '</p></div>'; }).join('') + '</div>' +
-      '<h4 style="margin:22px 0 10px">Related</h4>' + related([['#t-confidentiality', 'Confidentiality and information sharing', 'grid'], ['#write-supervision', 'Case for supervision', 'pen'], ['#you-reflect', 'Reflecting on a session', 'heart'], ['#you-balint', 'A case discussion group', 'heart']]) +
-      src('American Counseling Association, ACA Code of Ethics; British Association for Counselling and Psychotherapy, Ethical Framework for the Counselling Professions.') + basis('guide', '', 'ethics') + '</div>';
+    var H = C.ethicsHub;
+    return '<div class="page">' + head('Reference', esc(H.t), H.lead) +
+      '<div class="contents two" style="margin:6px 0 14px">' + H.tiles.map(function (c) { return '<a class="ccard" href="' + c[0] + '"><span class="ci">' + ic(c[1]) + '</span><span class="ct"><b>' + esc(c[2]) + '</b><span class="small muted">' + esc(c[3]) + '</span></span></a>'; }).join('') + '</div>' +
+      '<div class="quickrow" style="margin-bottom:22px"><span class="xs muted">Quick access</span>' + H.quick.map(function (q) { return '<a href="' + q[0] + '">' + esc(q[1]) + '</a>'; }).join('') + '</div>' +
+      '<div class="card principles"><h3>Guiding principles</h3><p class="small muted" style="margin-top:4px">The values behind everything in this toolkit.</p><ol class="steps" style="margin-top:12px">' + C.principles.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div>' +
+      '<h2 style="margin:26px 0 12px">Principles in practice</h2><div class="grid2">' + C.ethics.map(function (e) { return '<div class="card"><h3>' + esc(e.h) + '</h3><p class="small" style="margin-top:6px">' + fmt(e.text) + '</p></div>'; }).join('') + '</div>' +
+      '<h2 style="margin:26px 0 12px">The codes behind this page</h2><div class="card"><dl class="basisdl">' + H.codes.map(function (c) { return '<dt>' + esc(c[0]) + '</dt><dd>' + esc(c[1]) + '</dd>'; }).join('') + '</dl><p class="small muted" style="margin-top:10px">' + esc(H.codesNote) + '</p></div>' +
+      '<h4 style="margin:22px 0 10px">Related</h4>' + related([['#write-supervision', 'Case for supervision', 'pen'], ['#you-reflect', 'Reflecting on a session', 'heart'], ['#you-balint', 'A case discussion group', 'heart'], ['#about-principles', 'About the principles', 'lock']]) +
+      src('American Counseling Association, ACA Code of Ethics, 2014; British Association for Counselling and Psychotherapy, Ethical Framework for the Counselling Professions 2026.') + basis('guide', '', 'ethics') + '</div>';
+  };
+  P.ethicsReason = function () {
+    var R = C.ethicsReason, v = tab.get('form.ethr', {}), ticks = tab.get('ticks.ethr', {});
+    return '<div class="page">' + crumbs([['#ethics', 'Ethics and boundaries'], ['', 'Thinking through a dilemma']]) + head('Ethics', esc(R.t), R.lead) +
+      '<div class="override" style="margin-top:0">' + ic('alert') + '<span>' + fmt(R.now) + '</span></div>' +
+      '<div class="card" style="margin-top:14px"><ul class="checks">' + R.checks.map(function (x, i) { var id = 'ethr-' + i; return '<li><label><input type="checkbox" data-tick="' + id + '"' + (ticks[id] ? ' checked' : '') + '><span><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</span></label></li>'; }).join('') + '</ul>' +
+      '<div class="f" style="margin-top:16px"><label for="ethr-why">My reasoning, and what I decided <span class="muted">(no names)</span></label><textarea id="ethr-why" rows="5">' + esc(v.why || '') + '</textarea></div>' +
+      '<div class="btns no-print" style="margin-top:12px"><button class="btn primary" type="button" id="ethrcopy">' + ic('copy') + 'Copy for supervision</button><button class="btn ghost" type="button" id="ethrclear">' + ic('reset') + 'Clear</button></div></div>' +
+      '<p class="small muted" style="margin-top:12px">' + esc(R.note) + ' Ticks and notes stay in this browser tab, and clear with New student.</p>' +
+      linksRow(R.links) + '</div>';
+  };
+  P.ethicsReason.after = function () {
+    var R = C.ethicsReason;
+    $('#ethr-why').addEventListener('input', function () { tab.set('form.ethr', { why: this.value }); });
+    $('#ethrclear').addEventListener('click', function () { tab.set('form.ethr', {}); tab.set('ticks.ethr', {}); $('#ethr-why').value = ''; $$('[data-tick^="ethr-"]').forEach(function (x) { x.checked = false; }); });
+    $('#ethrcopy').addEventListener('click', function () {
+      var t = tab.get('ticks.ethr', {});
+      copy('THINKING THROUGH AN ETHICAL DILEMMA\n' + todayShort() + '\n\n' + R.checks.map(function (x, i) { return (t['ethr-' + i] ? '[x] ' : '[ ] ') + x[0] + ': ' + x[1]; }).join('\n') + '\n\nMy reasoning, and what I decided:\n' + ($('#ethr-why').value || '') + '\n\n' + R.note);
+    });
   };
   P.reading = function () {
     return '<div class="page">' + head('Reference', 'Further reading', 'The guidance and books behind this toolkit, for when you want the full version.') +
@@ -5964,12 +6415,13 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     if (y.tool === 'audit') return P.audit(y);
     if (y.tool === 'maturity') return P.maturity(y);
     if (y.tool === 'wardens') return P.wardens(y);
+    if (y.tool === 'know') return P.know(y);
     if (id === 'workshops') return P.workshops(y);
     if (id === 'workload') return P.workload(y);
     return '<div class="page' + (id === 'kit' || id === 'year' ? ' wide' : '') + '">' + crumbs([['#campus', 'Your campus'], ['', y.t]]) + head('Your campus', esc(y.t), y.lead) + '<div class="card">' + blocks(y.blocks, id) + '</div>' +
       linksRow(y.links) + '<div class="btns no-print" style="margin-top:12px"><button class="btn x-top" onclick="window.print()">' + ic('print') + 'Print</button></div>' + src(y.src) + '</div>';
   };
-  P.campusPage.after = function (id) { var y = C.campus.filter(function (x) { return x.id === id; })[0]; if (y && y.tool === 'audit') P.audit.after(y); if (y && y.tool === 'maturity') P.maturity.after(y); if (y && y.tool === 'wardens') P.wardens.after(); if (id === 'workshops') P.workshops.after(); if (id === 'workload') P.workload.after(); };
+  P.campusPage.after = function (id) { var y = C.campus.filter(function (x) { return x.id === id; })[0]; if (y && y.tool === 'audit') P.audit.after(y); if (y && y.tool === 'maturity') P.maturity.after(y); if (y && y.tool === 'wardens') P.wardens.after(); if (y && y.tool === 'know') P.know.after(); if (id === 'workshops') P.workshops.after(); if (id === 'workload') P.workload.after(); };
   P.audit = function (y) {
     var a = store.get('audit', {});
     var opts = ['Yes', 'Partly', 'No', 'Don\'t know'];
@@ -6012,6 +6464,71 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
   P.wardens.after = function () {
     var m = me();
     $('#wshare').addEventListener('click', function () { share('If a student you know is struggling', 'IF A STUDENT YOU KNOW IS STRUGGLING\n\nNotice: missing class or meals, staying in the room, giving things away, talk of being a burden or of dying, worrying posts.\n\nAsk: "You\'ve seemed low lately. How are you, really?" "Are you thinking about ending your life?" Asking doesn\'t put the idea in their head.\n\nAct: in danger now, stay with them and call 112. Otherwise walk them to the counsellor, or call together. Don\'t promise to keep it secret.\n\nTell the counsellor: what you saw and heard, in their words; when; who else knows; how to reach the student.\n\nOur counsellor: ' + [m.name, m.phone, m.place, m.hours].filter(Boolean).join(', ') + '\nAfter hours: Tele-MANAS 14416 (free, 24 hours). Emergency 112.'); });
+  };
+
+  /* ---- Two chairs: the film ---- */
+  function enc(p) { return p.split('/').map(encodeURIComponent).join('/'); }
+  P.film = function () {
+    var F = C.film;
+    return '<div class="page">' + head(esc(F.kicker), esc(F.t), F.lead) +
+      '<figure class="filmbox"><video controls preload="metadata" playsinline poster="' + enc('film/Two Chairs poster.jpg') + '"><source src="' + enc(F.files[0][0]) + '" type="video/mp4"><track kind="captions" srclang="en" label="English" src="' + enc('film/Two Chairs captions.vtt') + '"></video><figcaption class="small muted">' + esc(F.facts) + '. The transcript is below.</figcaption></figure>' +
+      '<p class="small" style="margin-top:12px">' + esc(F.forWhom) + '</p>' +
+      '<div class="grid2" style="margin-top:16px">' + F.sections.map(function (x) { return '<div class="card"><h3>' + esc(x.h) + '</h3><ul class="dots small" style="margin-top:8px">' + x.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul><div class="toolchips" style="margin-top:12px">' + x.links.map(function (l) { return '<a class="toolchip" href="' + l[0] + '">' + ic('next') + esc(l[1]) + '</a>'; }).join('') + '</div></div>'; }).join('') + '</div>' +
+      '<div class="endnote" style="margin-top:16px">' + ic('phone') + '<span>Need to talk to someone now? Tele-MANAS <a class="tel" href="tel:14416">14416</a>, free, 24 hours, in many languages. Emergency <a class="tel" href="tel:112">112</a>.</span></div>' +
+      '<h2 style="margin:28px 0 8px">Five conversations</h2><p class="small muted" style="margin-bottom:12px">' + esc(F.cardsLead) + ' Tap a card to open the full-size image.</p>' +
+      '<div class="cardgrid">' + F.cards.map(function (c, i) { return '<a class="fcard" href="' + enc(c[0]) + '" target="_blank" rel="noopener"><img src="' + enc(c[0].replace('cards/', 'cards/small/').replace('.png', '.jpg')) + '" alt="Card ' + (i + 1) + ' of 5: ' + esc(c[1] + ' ' + c[2]) + '" loading="lazy" width="480" height="480"><span class="small">' + ic('download') + esc(c[1]) + '</span></a>'; }).join('') + '</div>' +
+      '<h2 style="margin:28px 0 8px">Download</h2><div class="list">' + F.files.map(function (f) { return '<a class="li" href="' + enc(f[0]) + '" target="_blank" rel="noopener"><b>' + esc(f[1]) + '</b><span class="s">' + esc(f[2]) + '</span><span class="r">' + ic('download') + '</span></a>'; }).join('') + '</div>' +
+      '<details class="card" style="margin-top:18px"><summary style="cursor:pointer;font-weight:700">Read the transcript, with scene descriptions</summary><dl class="transcript">' + F.transcript.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd' + (r[2] ? ' class="scene"' : '') + '>' + esc(r[2] ? '[' + r[1] + ']' : r[1]) + '</dd>'; }).join('') + '</dl></details>' +
+      '<p class="small muted" style="margin-top:16px">' + esc(F.share) + ' ' + esc(F.credit) + '</p></div>';
+  };
+
+  /* ---- Know your campus counsellor ---- */
+  var CHAIRS = '<svg viewBox="0 0 120 50" aria-hidden="true"><path d="M44 31 Q60 40 76 31" fill="none" stroke="#A63D24" stroke-width="1.6"/><rect x="12" y="4" width="8" height="30" rx="3" fill="#B9573A"/><rect x="12" y="25" width="34" height="8" rx="3" fill="#C9673F"/><rect x="16" y="33" width="3" height="14" fill="#6B4A2E"/><rect x="40" y="33" width="3" height="14" fill="#6B4A2E"/><rect x="100" y="4" width="8" height="30" rx="3" fill="#4F5B22"/><rect x="74" y="25" width="34" height="8" rx="3" fill="#5E6B2C"/><rect x="77" y="33" width="3" height="14" fill="#6B4A2E"/><rect x="101" y="33" width="3" height="14" fill="#6B4A2E"/></svg>';
+  function kvals() {
+    var v = store.get('kcard', null) || {}, m = me();
+    C.know.fields.forEach(function (f) { if (v[f[0]] == null) v[f[0]] = f[2] ? (m[f[2]] || '') : ''; });
+    return v;
+  }
+  function kcard(d) {
+    var K = C.know, row = function (lab, x) { return x ? '<div class="krow"><span class="kl">' + lab + '</span><span>' + esc(x) + '</span></div>' : ''; };
+    return '<div class="kcard"><div class="ktop">' + CHAIRS + '<span class="kicker">Know your campus counsellor</span></div>' +
+      '<p class="kh">' + esc(K.head1) + '<br>' + esc(K.head2) + '</p>' +
+      '<p class="kinst">' + esc(d.inst || 'Your institution') + '</p><p class="ksvc">' + esc(d.service || 'Student counselling service') + '</p>' +
+      row('Counsellor', [d.name, d.desig].filter(Boolean).join(', ')) + row('Where', d.place) + row('When', d.hours) + row('Booking', d.book) + row('Phone', d.phone) + row('Email', d.email) +
+      '<p class="kpriv">' + esc(K.privacy) + '</p><p class="kafter">' + esc(K.after) + '</p><p class="kcred">' + esc(K.credit) + '</p></div>';
+  }
+  function kcardText(d) {
+    var K = C.know, l = function (lab, x) { return x ? lab + ': ' + x + '\n' : ''; };
+    return 'KNOW YOUR CAMPUS COUNSELLOR\n' + K.head1 + ' ' + K.head2 + '\n\n' + (d.inst || 'Your institution') + '\n' + (d.service || 'Student counselling service') + '\n' +
+      l('Counsellor', [d.name, d.desig].filter(Boolean).join(', ')) + l('Where', d.place) + l('When', d.hours) + l('Booking', d.book) + l('Phone', d.phone) + l('Email', d.email) +
+      '\n' + K.privacy + '\n' + K.after;
+  }
+  P.know = function (y) {
+    var K = C.know, v = kvals(), m = me();
+    return '<div class="page">' + crumbs([['#campus', 'Your campus'], ['', y.t]]) + head('Your campus', esc(y.t), y.lead) +
+      '<h2 style="margin:6px 0 8px">The 60-second check</h2><p class="small" style="margin-bottom:10px">' + esc(K.check) + '</p>' +
+      '<div class="card">' + blocks([{ checks: K.items, reset: true }], 'know') + '<div class="btns no-print" style="margin-top:10px"><button class="btn" type="button" id="kgap">' + ic('copy') + 'Copy what\'s missing</button></div></div>' +
+      '<h2 style="margin:28px 0 8px">Make a card or poster</h2><p class="small" style="margin-bottom:12px">' + esc(K.note) + '</p>' +
+      '<div class="kwork"><div class="card"><form class="form" id="kform" onsubmit="return false">' + K.fields.map(function (f) { return '<div class="f"><label for="k-' + f[0] + '">' + esc(f[1]) + '</label><input type="text" id="k-' + f[0] + '" data-k="' + f[0] + '" value="' + esc(v[f[0]] || '') + '" placeholder="' + esc(f[3]) + '"></div>'; }).join('') +
+      '<div class="f"><span class="lab" id="kfmt-l">Print as</span><div class="seg wrap" role="radiogroup" aria-labelledby="kfmt-l"><label><input type="radio" name="kfmt" value="cards" checked><span>Four cards on A4</span></label><label><input type="radio" name="kfmt" value="poster"><span>One A4 poster</span></label></div></div></form>' +
+      '<div class="btns no-print" style="margin-top:14px"><button class="btn primary" type="button" id="kprint">' + ic('print') + 'Print</button><button class="btn" type="button" id="kcopy">' + ic('copy') + 'Copy the text</button>' + (m.name ? '' : '<a class="btn ghost" href="#me">' + ic('user') + 'Add My details</a>') + '</div></div>' +
+      '<div class="kprev"><p class="xs muted" style="margin:0 0 6px">Preview</p><div id="kcard" aria-live="polite">' + kcard(v) + '</div></div></div>' +
+      '<div class="kprint" id="kprintarea"></div>' +
+      '<p class="small muted" style="margin-top:14px">Print on thick paper and cut into four, for hostel noticeboards, the library and the canteen. Check the details each term.</p></div>';
+  };
+  P.know.after = function () {
+    var K = C.know, v = kvals();
+    $('#kform').addEventListener('input', function (e) { var k = e.target.getAttribute('data-k'); if (!k) return; v[k] = e.target.value; store.set('kcard', v); $('#kcard').innerHTML = kcard(v); });
+    $('#kcopy').addEventListener('click', function () { copy(kcardText(v)); });
+    $('#kgap').addEventListener('click', function () { var t = tab.get('ticks.know', {}), miss = K.items.filter(function (x, i) { return !t['know-' + i]; }); copy(miss.length ? K.todo + '\n' + miss.map(function (x) { return '- ' + x; }).join('\n') : 'All ten are in place. Check them again each term.'); });
+    $('#kprint').addEventListener('click', function () {
+      var poster = $('input[name=kfmt]:checked').value === 'poster', area = $('#kprintarea'), root = document.documentElement;
+      area.innerHTML = poster ? kcard(v) : [0, 1, 2, 3].map(function () { return kcard(v); }).join('');
+      root.classList.add('kprinting'); root.classList.toggle('kposter', poster);
+      var done = function () { root.classList.remove('kprinting', 'kposter'); area.innerHTML = ''; window.removeEventListener('afterprint', done); };
+      window.addEventListener('afterprint', done);
+      window.print();
+    });
   };
 
   /* ---- numbers ---- */
@@ -6076,9 +6593,10 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
 
   /* ---- the handbook ---- */
   P.book = function () {
-    return '<div class="page">' + head('The handbook', 'Campus Care Connect: the handbook', 'A ' + Object.keys(C.book).length + '-page field guide for student counsellors, first edition, December 2026, revised after an editorial review. The contents, page references and phone numbers are clickable. The fillable forms are in a separate file, so the book itself holds no one\'s details.') +
+    return '<div class="page">' + head('The handbook', 'Campus Care Connect: the handbook', 'A ' + Object.keys(C.book).length + '-page field guide for student counsellors, first edition, December 2026, revised after several reviews. The contents, page references and phone numbers are clickable. The fillable forms are in a separate file, so the book itself holds no one\'s details.') +
       '<div class="card feature" style="grid-template-columns:150px minmax(0,1fr)"><img src="img/cover.jpg" alt="The handbook cover: students under a rain tree" style="width:150px;height:190px;object-position:50% 80%"><div class="stack" style="gap:10px"><b>' + esc(C.meta.authors) + '</b><span class="small muted">' + esc(C.meta.dept) + '</span><div class="btns"><a class="btn primary" href="' + PDF + '" target="_blank" rel="noopener">' + ic('book') + 'Open the PDF</a><a class="btn x-dl" id="pdfdl" href="' + PDF + '" download>' + ic('download') + 'Download</a></div></div></div>' +
       '<div class="card"><h3>Working forms</h3><p class="small" style="margin-top:6px">A4 fillable copies of the safety plan, referral note, session note, urgent referral handover and supervision sheet. Once filled in they are confidential: use a device your institution approves for student records, and a fresh copy for each student.</p><div class="btns" style="margin-top:12px"><a class="btn" href="' + FORMS + '" target="_blank" rel="noopener">' + ic('file') + 'Open the forms</a><a class="btn x-dl" id="formsdl" href="' + FORMS + '" download>' + ic('download') + 'Download</a></div></div>' +
+      '<div class="card"><h3>Pocket cards for your phone</h3><p class="small" style="margin-top:6px">The two pocket cards from the front of the book, as images to keep on your phone.</p><div class="btns" style="margin-top:12px"><a class="btn" href="cards/Pocket%20card%201.png" target="_blank" rel="noopener">' + ic('download') + 'When it\'s serious</a><a class="btn" href="cards/Pocket%20card%202.png" target="_blank" rel="noopener">' + ic('download') + 'Numbers and words</a></div></div>' +
       '<div class="card"><h3>If you have an earlier copy</h3><p class="small" style="margin-top:6px">' + esc(C.bookFixes.lead) + '</p><ul class="dots" style="margin-top:8px">' + C.bookFixes.items.map(li).join('') + '</ul></div>' +
       C.chapters.map(function (g) { return '<h4 style="margin:24px 0 10px">' + esc(g.g) + '</h4><div class="list">' + g.rows.map(function (r) { var n = C.book[r[1]]; return '<a class="li" href="' + PDF + '#page=' + n + '" target="_blank" rel="noopener"><b>' + esc(r[0]) + '</b><span class="r"><span class="muted small">page ' + n + '</span>' + ic('next') + '</span></a>'; }).join('') + '</div>'; }).join('') + '</div>';
   };
@@ -6429,7 +6947,7 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
   }
   P.report = function (from) {
     var e = from ? INDEX.filter(function (x) { return x.href === '#' + from; })[0] : null, title = e ? e.t : (from || '');
-    return '<div class="page">' + crumbs([['#about', 'About'], ['', 'Report a problem']]) + head('About', 'Report a problem or suggest an improvement', 'Tell the editors about anything wrong, unsafe, out of date or missing. Nothing is sent automatically: you copy the report' + (C.meta.reportTo ? ', or email it,' : '') + ' and send it yourself.') +
+    return '<div class="page">' + crumbs([['#about', 'About'], ['', 'Report a problem']]) + head('About', 'Report a problem or suggest an improvement', 'Tell the editors about anything wrong, unsafe, out of date or missing. Nothing is sent automatically: you copy the report and send it yourself.') +
       '<div class="override">' + ic('lock') + '<span><b>No student details.</b> Don\'t include a student\'s or patient\'s name, or anything that could identify them.</span></div>' +
       '<div class="card" style="margin-top:14px"><form class="form" id="rform" onsubmit="return false">' +
         '<div class="f"><label for="r-page">Page</label><input type="text" id="r-page" value="' + esc(title) + '"></div>' +
@@ -6439,13 +6957,12 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
         '<div class="f"><label for="r-ref">Supporting reference, if any</label><input type="text" id="r-ref"></div>' +
         '<div class="f"><label for="r-who">Your name and role (optional)</label><input type="text" id="r-who"></div>' +
       '</form></div>' +
-      '<div class="btns" style="margin-top:14px"><button class="btn primary" type="button" id="rcopy">' + ic('copy') + 'Copy the report</button>' + (C.meta.reportTo ? '<a class="btn" id="rmail" href="#">' + ic('share') + 'Email it</a>' : '') + '</div>' +
-      (C.meta.reportTo ? '' : '<p class="small muted" style="margin-top:10px">Send the copied report to the Department of Psychiatry, St. John\'s Medical College, Bengaluru. Mark anything unsafe as urgent.</p>') + '<p class="small muted" style="margin-top:6px">This is for corrections and feedback on the toolkit. It isn\'t for emergencies or advice about a student: in an emergency, call 112.</p></div>';
+      '<div class="btns" style="margin-top:14px"><button class="btn primary" type="button" id="rcopy">' + ic('copy') + 'Copy the report</button></div>' +
+      '<p class="small muted" style="margin-top:10px">Send the copied report to the Department of Psychiatry, St. John\'s Medical College, Bengaluru. Mark anything unsafe as urgent.</p>' + '<p class="small muted" style="margin-top:6px">This is for corrections and feedback on the toolkit. It isn\'t for emergencies or advice about a student: in an emergency, call 112.</p></div>';
   };
   P.report.after = function (from) {
     function text() { var t = $('input[name=rt]:checked').value; return 'CAMPUS CARE CONNECT: REPORT\nVersion ' + C.meta.version + '\nPage: ' + $('#r-page').value + (from ? ' (#' + from + ')' : '') + '\nType: ' + t + '\nWhat is wrong: ' + $('#r-what').value + '\nSuggested correction: ' + $('#r-fix').value + '\nReference: ' + $('#r-ref').value + '\nFrom: ' + $('#r-who').value; }
     $('#rcopy').addEventListener('click', function () { copy(text()); });
-    var m = $('#rmail'); if (m) m.addEventListener('click', function (e) { e.preventDefault(); var t = $('input[name=rt]:checked').value; location.href = 'mailto:' + C.meta.reportTo + '?subject=' + encodeURIComponent((t === C.reportTypes[0] ? 'URGENT: ' : '') + 'Campus Care Connect: ' + t) + '&body=' + encodeURIComponent(text()); });
   };
 
   P.decisions = function () {
@@ -6488,11 +7005,13 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     function cards(list, label) { return '<div class="grid3">' + list.map(function (c, i) { return '<a class="acard" href="#lab-sim-' + c.id + '"><span class="kicker">' + label + ' ' + (i + 1) + '</span><b>' + esc(c.t) + '</b><span class="small muted">' + esc(c.comp) + '</span></a>'; }).join('') + '</div>'; }
     function lin(h, t, s) { return '<a class="li" href="' + h + '"><b>' + t + '</b><span class="s">' + s + '</span><span class="r">' + ic('next') + '</span></a>'; }
     return '<div class="page wide">' + head('Learning', 'Practice lab', 'Practise conversations, repairs and decisions with fictional students. Each case shows the reasoning behind different responses; none has a single right sentence. Nothing you choose is stored.') +
-      '<div class="filters no-print">' + [['lconv', 'Conversations'], ['lrep', 'Repair lab'], ['lreason', 'Formulation lab'], ['leth', 'Ethics lab'], ['lreh', 'Rehearsal room'], ['lskill', 'Skills and self-check']].map(function (x) { return '<button data-jump="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="filters no-print">' + [['lconv', 'Conversations'], ['ltrans', 'Transcript lab'], ['lrep', 'Repair lab'], ['lreason', 'Formulation lab'], ['leth', 'Ethics lab'], ['levo', 'Evolving dilemmas'], ['lreh', 'Rehearsal room'], ['lskill', 'Skills and self-check']].map(function (x) { return '<button data-jump="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
       '<section class="sgroup" id="g-lconv"><h2 class="labh">Conversations</h2><p class="small muted">Hard conversations, three moments each.</p>' + cards(conv, 'Case') + '</section>' +
+      '<section class="sgroup" id="g-ltrans"><h2 class="labh">Transcript lab</h2><p class="small muted">Short conversations to read slowly. Tap a line to see what it may mean, then compare another way it could go.</p><div class="list">' + C.transcripts.map(function (t) { return lin('#lab-transcript-' + t.id, esc(t.t), esc(t.goal)); }).join('') + '</div></section>' +
       '<section class="sgroup" id="g-lrep"><h2 class="labh">Repair lab</h2><p class="small muted">When something has gone wrong between you and a student: noticing it, apologising and putting it right.</p>' + cards(rep, 'Repair') + '</section>' +
       '<section class="sgroup" id="g-lreason"><h2 class="labh">Formulation lab</h2><p class="small muted">Gather the picture before deciding what it is, build a working explanation, and choose what to change.</p><div class="list">' + lin('#reason', 'Open the formulation lab', 'Listen before you know, the formulation canvas, and what you\'re trying to change.') + '</div></section>' +
       '<section class="sgroup" id="g-leth"><h2 class="labh">Ethics lab</h2><p class="small muted">' + C.dilemmas.length + ' dilemmas on confidentiality, families, boundaries, safeguarding, institutional pressure, referral and records.</p><div class="list">' + lin('#lab-ethics', 'Open the ethics lab', 'One decision at a time, with the reasoning behind each option.') + '</div></section>' +
+      '<section class="sgroup" id="g-levo"><h2 class="labh">Evolving dilemmas</h2><p class="small muted">One case, four stages. New information arrives at each stage, and you decide again.</p><div class="list">' + C.evolve.map(function (e) { return lin('#lab-evolve-' + e.id, esc(e.t), esc(e.cat)); }).join('') + '</div></section>' +
       '<section class="sgroup" id="g-lreh"><h2 class="labh">Rehearsal room</h2><p class="small muted">Situations involving several people, for practising roles and limits. Each prints as a group exercise.</p><div class="list">' + C.rehearse.map(function (r) { return lin('#lab-rehearse-' + r.id, esc(r.t), esc(r.people)); }).join('') + '</div></section>' +
       '<section class="sgroup" id="g-lskill"><h2 class="labh">Skills and self-check</h2><div class="list">' + lin('#lab-skills', 'Small skills', 'Twelve skills for the next thirty seconds of a conversation.') + lin('#lab-self', 'Competency self-check', 'Rate yourself on ten areas and get suggestions. Nothing is saved.') + lin('#packages', 'Brief packages', 'How to organise several sessions around an approach.') + '</div></section>' +
       '<p class="small muted" style="margin-top:22px">' + FICTION + '</p></div>';
@@ -6501,8 +7020,9 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
   var QE = { good: ['Defensible', 'q-help'], part: ['Partly defensible', 'q-mixed'], poor: ['Hard to defend', 'q-hinder'] };
   P.dilemmas = function () {
     var cats = C.dilemmaCats;
-    return '<div class="page">' + crumbs([['#lab', 'Practice lab'], ['', 'Ethics lab']]) + head('Practice lab', 'Ethics lab', 'Practise ethical reasoning one decision at a time. Choose what you would do first, then see how each option holds up and why. The labels describe how defensible an option is; they aren\'t legal rulings.') +
+    return '<div class="page">' + crumbs([['#lab', 'Practice lab'], ['', 'Ethics lab']]) + head('Practice lab', 'Ethics lab', 'Practise ethical reasoning one decision at a time. Choose what you would do first, then see how each option holds up and why. The labels describe how defensible an option is in the usual case; they aren\'t legal rulings. Each principle also says whether it is set by law, a clear professional duty or a judgement call that the details of a real case can change.') +
       Object.keys(cats).map(function (k) { return '<h4 style="margin:18px 0 10px">' + esc(cats[k]) + '</h4><div class="list">' + C.dilemmas.filter(function (d) { return d.cat === k; }).map(function (d) { return '<a class="li" href="#lab-ethics-' + d.id + '"><b>' + esc(d.t) + '</b><span class="r">' + ic('next') + '</span></a>'; }).join('') + '</div>'; }).join('') +
+      '<div class="list" style="margin-top:22px">' + lin2('#lab-evolve', 'Evolving dilemmas', 'When the facts change: three cases in four stages, deciding again as new information arrives.') + '</div>' +
       '<p class="small muted" style="margin-top:18px">' + FICTION + '</p></div>';
   };
   P.dilemma = function (id) {
@@ -6517,9 +7037,75 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     $$('#dopts .opt').forEach(function (b) { b.addEventListener('click', function () {
       var k = Number(b.getAttribute('data-k'));
       $$('#dopts .opt').forEach(function (x, kk) { var o = d.opts[kk]; x.disabled = true; x.classList.add(QE[o.q][1]); if (kk === k) x.classList.add('chosen'); x.insertAdjacentHTML('beforeend', '<span class="qtag">' + (kk === k ? 'Your choice · ' : '') + QE[o.q][0] + '</span><span class="why">' + esc(o.fb) + '</span>'); });
-      $('#dres').innerHTML = '<div class="override ok" style="margin-top:14px">' + ic('flag') + '<span><b>The principle.</b> ' + esc(d.key) + '</span></div>' + linksRow(d.links) + '<div class="btns" style="margin-top:16px"><a class="btn primary" href="#lab-ethics-' + nx.id + '">Next dilemma' + ic('next') + '</a><a class="btn" href="#lab-ethics">All dilemmas</a></div>';
+      var bs = C.dilemmaBasis[d.id], bk = bs && C.dilemmaBasisKinds[bs[0]];
+      $('#dres').innerHTML = '<div class="override ok" style="margin-top:14px">' + ic('flag') + '<span><b>The principle.</b> ' + esc(d.key) + '</span></div>' + (bk ? '<p class="basisline small"><span class="btag b-' + bs[0] + '">' + esc(bk[0]) + '</span> ' + esc(bs[1]) + '</p>' : '') + linksRow(d.links) + '<div class="btns" style="margin-top:16px"><a class="btn primary" href="#lab-ethics-' + nx.id + '">Next dilemma' + ic('next') + '</a><a class="btn" href="#lab-ethics">All dilemmas</a></div>';
     }); });
   };
+  /* ---- evolving dilemmas ---- */
+  P.evolveList = function () {
+    return '<div class="page">' + crumbs([['#lab', 'Practice lab'], ['', 'Evolving dilemmas']]) + head('Practice lab', 'Evolving dilemmas', 'Real decisions are rarely made once. In each case new information arrives in stages: decide what you would do, look at what to weigh, then see what changes. Use it alone, or stage by stage with a group.') +
+      '<div class="list">' + C.evolve.map(function (e) { return '<a class="li" href="#lab-evolve-' + e.id + '"><b>' + esc(e.t) + '</b><span class="s">' + esc(e.cat) + '. ' + esc(e.intro) + '</span><span class="r">' + ic('next') + '</span></a>'; }).join('') + '</div>' +
+      '<p class="small muted" style="margin-top:18px">' + FICTION + '</p></div>';
+  };
+  P.evolve = function (id) {
+    var E = C.evolve.filter(function (x) { return x.id === id; })[0]; if (!E) return P.notfound();
+    var n = E.stages.length;
+    return '<div class="page">' + crumbs([['#lab-evolve', 'Evolving dilemmas'], ['', E.t]]) + head('Evolving dilemma · ' + esc(E.cat), esc(E.t), E.intro) +
+      '<div class="evo">' + E.stages.map(function (st, i) {
+        return '<section class="card evostage" data-i="' + i + '"' + (i ? ' hidden' : '') + '><p class="kicker" tabindex="-1">Stage ' + (i + 1) + ' of ' + n + ' · ' + esc(st.h) + '</p>' +
+          '<div class="evosit' + (i ? ' new' : '') + '"><span class="who">' + (i ? 'New information' : 'The situation') + '</span><p>' + esc(st.s) + '</p></div>' +
+          '<h3 style="margin:14px 0 6px">' + esc(st.q) + '</h3><p class="small muted">Decide, or talk it over, before you look.</p>' +
+          '<div class="btns no-print" style="margin-top:10px"><button class="btn" type="button" data-show="' + i + '" aria-expanded="false" aria-controls="evt-' + i + '">' + ic('eye') + 'What to weigh</button></div>' +
+          '<div class="evothink" id="evt-' + i + '" hidden><ul class="dots small">' + st.think.map(li).join('') + '</ul></div>' +
+          '<div class="btns no-print" style="margin-top:14px">' + (i ? '<button class="btn ghost" type="button" data-go="' + (i - 1) + '">' + ic('back') + 'Back</button>' : '') +
+          (i < n - 1 ? '<button class="btn primary" type="button" data-go="' + (i + 1) + '">Reveal new information' + ic('next') + '</button>' : '<button class="btn primary" type="button" data-go="end">What changed' + ic('next') + '</button>') + '</div></section>';
+      }).join('') +
+      '<section class="card evostage" data-i="end" hidden><p class="kicker" tabindex="-1">Looking back</p><h2 style="margin-top:4px">What changed, and why</h2><ol class="steps" style="margin-top:12px">' + E.stages.map(function (st) { return '<li><b>' + esc(st.h) + ':</b> ' + esc(st.key) + '</li>'; }).join('') + '</ol>' +
+        '<div class="override ok" style="margin-top:14px">' + ic('flag') + '<span><b>The principle.</b> ' + esc(E.principle) + '</span></div>' + linksRow(E.links) +
+        '<div class="btns no-print" style="margin-top:16px"><button class="btn ghost" type="button" data-go="0">' + ic('reset') + 'Start again</button><a class="btn" href="#lab-evolve">All evolving dilemmas</a></div></section></div>' +
+      '<div class="btns no-print" style="margin-top:12px"><button class="btn ghost" type="button" id="evoall">Show every stage</button><button class="btn x-top" onclick="window.print()">' + ic('print') + 'Print for a group</button></div>' +
+      '<p class="small muted" style="margin-top:14px">' + FICTION + ' The aim is to practise revising a decision as the facts change.</p></div>';
+  };
+  P.evolve.after = function () {
+    if (!$('.evo')) return;
+    var stages = $$('.evostage');
+    function go(t) { stages.forEach(function (s) { s.hidden = s.getAttribute('data-i') !== String(t); }); var cur = $('.evostage[data-i="' + t + '"] .kicker'); if (cur) { cur.focus({ preventScroll: true }); cur.closest('.evostage').scrollIntoView({ block: 'start', behavior: 'smooth' }); } }
+    $('.evo').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-show]');
+      if (b) { var box = $('#evt-' + b.getAttribute('data-show')), open = box.hidden; box.hidden = !open; b.setAttribute('aria-expanded', String(open)); return; }
+      var g = e.target.closest('[data-go]'); if (g) go(g.getAttribute('data-go'));
+    });
+    $('#evoall').addEventListener('click', function () { stages.forEach(function (s) { s.hidden = false; }); $$('.evothink').forEach(function (t) { t.hidden = false; }); $$('[data-show]').forEach(function (b) { b.setAttribute('aria-expanded', 'true'); }); });
+  };
+
+  /* ---- transcript lab ---- */
+  P.transcripts = function () {
+    return '<div class="page">' + crumbs([['#lab', 'Practice lab'], ['', 'Transcript lab']]) + head('Practice lab', 'Transcript lab', 'Short, fictional conversations to read slowly. Tap any line to see what it may mean, then compare it with another way the conversation could go.') +
+      '<div class="list">' + C.transcripts.map(function (t) { return '<a class="li" href="#lab-transcript-' + t.id + '"><b>' + esc(t.t) + '</b><span class="s">' + esc(t.goal) + '</span><span class="r">' + ic('next') + '</span></a>'; }).join('') + '</div>' +
+      '<p class="small muted" style="margin-top:18px">' + FICTION + '</p></div>';
+  };
+  function tline(l, i, still) {
+    var who = l[0] === 's' ? 'Student' : 'Counsellor', cls = 'tline ' + (l[0] === 's' ? 'ts' : 'tc');
+    if (still) return '<div class="' + cls + '"><div class="tbub static"><span class="who">' + who + '</span><span class="tt">' + esc(l[1]) + '</span></div></div>';
+    return '<div class="' + cls + '"><button type="button" class="tbub" aria-expanded="false" aria-controls="tn-' + i + '"><span class="who">' + who + '</span><span class="tt">' + esc(l[1]) + '</span></button><div class="tnote" id="tn-' + i + '" hidden>' + ic('search') + '<span>' + esc(l[2]) + '</span></div></div>';
+  }
+  P.transcript = function (id) {
+    var T = C.transcripts.filter(function (x) { return x.id === id; })[0]; if (!T) return P.notfound();
+    return '<div class="page">' + crumbs([['#lab-transcript', 'Transcript lab'], ['', T.t]]) + head('Transcript lab', esc(T.t), '') +
+      '<div class="override ok" style="margin-top:0">' + ic('flag') + '<span><b>Learning goal.</b> ' + esc(T.goal) + '</span></div>' +
+      '<p class="small muted" style="margin:14px 0 10px">Tap any line to see what it may mean.</p>' +
+      '<div class="tscript">' + T.lines.map(function (l, i) { return tline(l, i); }).join('') + '</div>' +
+      '<div class="btns no-print" style="margin-top:12px"><button class="btn ghost" type="button" id="tall">Show all notes</button></div>' +
+      (T.better ? '<details class="card tbetter" style="margin-top:18px"><summary style="cursor:pointer;font-weight:700">Another way it could go</summary><div class="tscript" style="margin-top:12px">' + T.better.map(function (l, i) { return tline(l, i, true); }).join('') + '</div></details>' : '') +
+      '<div class="card" style="margin-top:14px"><h3>What to take from this</h3><ul class="dots small" style="margin-top:8px">' + T.take.map(li).join('') + '</ul></div>' + linksRow(T.links) +
+      '<p class="small muted" style="margin-top:14px">' + FICTION + '</p></div>';
+  };
+  P.transcript.after = function () {
+    if (!$('.tscript')) return;
+    $('.tscript').addEventListener('click', function (e) { var b = e.target.closest('button.tbub'); if (!b) return; var n = $('#' + b.getAttribute('aria-controls')), open = n.hidden; n.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+    $('#tall').addEventListener('click', function () { var all = $$('.tscript .tnote'), anyHidden = all.some(function (n) { return n.hidden; }); all.forEach(function (n) { n.hidden = !anyHidden; }); $$('button.tbub').forEach(function (b) { b.setAttribute('aria-expanded', String(anyHidden)); }); this.textContent = anyHidden ? 'Hide the notes' : 'Show all notes'; });
+  };
+
   P.rehearsals = function () {
     return '<div class="page">' + crumbs([['#lab', 'Practice lab'], ['', 'Rehearsal room']]) + head('Practice lab', 'Rehearsal room', 'Situations that involve several people with different needs and duties. Think them through on your own, or print one as a group exercise for a workshop.') +
       '<div class="list">' + C.rehearse.map(function (r) { return '<a class="li" href="#lab-rehearse-' + r.id + '"><b>' + esc(r.t) + '</b><span class="s">' + esc(r.people) + '</span><span class="r">' + ic('next') + '</span></a>'; }).join('') + '</div><p class="small muted" style="margin-top:18px">' + FICTION + '</p></div>';
@@ -6674,9 +7260,9 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     [/^(?:home)?$/, 'home'], [/^now$/, 'now'], [/^now-([\w-]+)$/, 'nowCard'],
     [/^topics$/, 'topics'], [/^t-([\w-]+)$/, 'topic'], [/^assess$/, 'assess'], [/^assess-(\w+)$/, 'assessPage'],
     [/^approaches$/, 'approaches'], [/^a-(\w+)$/, 'approach'], [/^language(?:-(\w+))?$/, 'language'],
-    [/^law$/, 'law'], [/^ethics$/, 'ethics'], [/^reading$/, 'reading'],
+    [/^law$/, 'law'], [/^ethics$/, 'ethics'], [/^ethics-reason$/, 'ethicsReason'], [/^two-chairs$/, 'film'], [/^reading$/, 'reading'],
     [/^session(?:-([\w-]+))?$/, 'session'], [/^think(?:-(\w+))?$/, 'think'], [/^safeguarding$/, 'safeguarding'], [/^report(?:-([\w-]+))?$/, 'report'], [/^decisions$/, 'decisions'], [/^d-(\w+)$/, 'decision'], [/^stuck$/, 'stuck'], [/^handover$/, 'handover'],
-    [/^lab$/, 'lab'], [/^reason$/, 'reason'], [/^reason-canvas$/, 'canvas'], [/^reason-listen-(\w+)$/, 'listen'], [/^reason-change$/, 'mechList'], [/^reason-change-(\w+)$/, 'mech'], [/^lab-ethics$/, 'dilemmas'], [/^lab-ethics-(\w+)$/, 'dilemma'], [/^lab-rehearse$/, 'rehearsals'], [/^lab-rehearse-(\w+)$/, 'rehearsal'], [/^lab-sim-(\w+)$/, 'sim'], [/^lab-skills$/, 'skills'], [/^lab-self$/, 'self'], [/^packages$/, 'packages'], [/^pk-(\w+)$/, 'pkg'], [/^nd$/, 'nd'], [/^changes$/, 'changes'],
+    [/^lab$/, 'lab'], [/^reason$/, 'reason'], [/^reason-canvas$/, 'canvas'], [/^reason-listen-(\w+)$/, 'listen'], [/^reason-change$/, 'mechList'], [/^reason-change-(\w+)$/, 'mech'], [/^lab-ethics$/, 'dilemmas'], [/^lab-evolve$/, 'evolveList'], [/^lab-evolve-(\w+)$/, 'evolve'], [/^lab-transcript$/, 'transcripts'], [/^lab-transcript-(\w+)$/, 'transcript'], [/^lab-ethics-(\w+)$/, 'dilemma'], [/^lab-rehearse$/, 'rehearsals'], [/^lab-rehearse-(\w+)$/, 'rehearsal'], [/^lab-sim-(\w+)$/, 'sim'], [/^lab-skills$/, 'skills'], [/^lab-self$/, 'self'], [/^packages$/, 'packages'], [/^pk-(\w+)$/, 'pkg'], [/^nd$/, 'nd'], [/^changes$/, 'changes'],
     [/^check$/, 'check'], [/^check-(\w+)$/, 'scale'], [/^write$/, 'write'], [/^write-(\w+)$/, 'builder'], [/^give$/, 'give'], [/^give-([\w-]+)$/, 'handout'],
     [/^you$/, 'you'], [/^you-(\w+)$/, 'youPage'], [/^campus$/, 'campus'], [/^campus-(\w+)$/, 'campusPage'],
     [/^numbers$/, 'numbers'], [/^me$/, 'me'], [/^book$/, 'book'], [/^about(?:-(\w+))?$/, 'about']
@@ -6704,7 +7290,7 @@ CCC.changes.unshift([`1.9`, `14 December 2026`, [
     var h1 = $('h1', main); document.title = (h1 && r[1] !== 'home' ? h1.textContent + ' · ' : '') + C.meta.name;
     if (P[r[1]].after) P[r[1]].after(m[1]);
     var top = path.split('-')[0] || 'home';
-    var sec = { t: 'topics', a: 'approaches', d: 'decisions', pk: 'approaches', packages: 'approaches', handover: 'now', changes: 'about', report: 'about', stuck: 'think' }[top] || top;
+    var sec = { t: 'topics', a: 'approaches', d: 'decisions', pk: 'approaches', packages: 'approaches', handover: 'now', changes: 'about', report: 'about', stuck: 'think', two: 'two-chairs' }[top] || top;
     var PINNABLE = /^(t|a|d|pk|assess|check|write|give|language|lab|now|you|campus|session|think|reason)-|^(stuck|handover|nd|decisions|session|packages|think|safeguarding|reason)$/;
     if (h1 && PINNABLE.test(path)) {
       var title = h1.textContent, rec = store.get('recent', []).filter(function (x) { return x.p !== path; });

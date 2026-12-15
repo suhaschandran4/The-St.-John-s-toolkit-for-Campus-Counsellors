@@ -1,6 +1,6 @@
 # Campus Care Connect: St. John's Toolkit for Student Counsellors
 
-Version 1.9, December 2026. A website for student counsellors in colleges, universities and coaching centres, made by the Department of Psychiatry, St. John's Medical College, Bengaluru. It goes with the Campus Care Connect handbook (first edition, December 2026, 113 pages), included here as a PDF, and with its fillable A4 working forms as a second PDF.
+Version 1.11, December 2026. A website for student counsellors in colleges, universities and coaching centres, made by the Department of Psychiatry, St. John's Medical College, Bengaluru. It goes with the Campus Care Connect handbook (first edition, December 2026, 114 pages), included here as a PDF, and with its fillable A4 working forms as a second PDF.
 
 It is a set of plain files. It needs no server, database or account, and it doesn't send what a user types to any server. What a counsellor enters for a student stays in that browser tab until they press New student or close the tab. Like any web host, GitHub Pages keeps routine records of visits, such as IP addresses.
 
@@ -15,7 +15,7 @@ After uploading, check that the `fonts` and `img` folders sit next to `index.htm
 
 ## Updating it
 
-Upload the new files over the old ones. From version 1.8 to 1.9, these changed: `index.html`, `sw.js`, `manifest.webmanifest`, `README.md`, and both PDFs. The `fonts` and `img` folders are unchanged.
+Upload the new files over the old ones. From version 1.10 to 1.11, these changed: `index.html`, `sw.js`, `README.md` and the handbook PDF. Coming from 1.9, also upload `NOTICE.md` and the two folders added in 1.10, `film` and `cards`. The forms PDF and the `fonts` and `img` folders are unchanged.
 
 Once a final web address is settled, it can go into the handbook, the forms and the film as a link and a QR code. Test any QR code with an ordinary phone camera before printing.
 
@@ -26,10 +26,12 @@ Copy this folder as it is into any folder on the web server. Keep the file names
 ## What's inside
 
 - `index.html`: the whole toolkit (content, styles and code in one file)
-- `Campus Care Connect Handbook.pdf`: the handbook, first edition, December 2026, revised 14 December 2026
+- `Campus Care Connect Handbook.pdf`: the handbook, first edition, December 2026, revised 15 December 2026
 - `Campus Care Connect Working Forms.pdf`: the fillable A4 forms that go with it (safety plan, referral note, session note, urgent referral handover, supervision preparation)
+- `film/`: Two chairs, the launch film (13 MB), a short upright version for phones, captions, a transcript and the poster frame
+- `cards/`: the Five conversations cards (full size and small previews) and the handbook's two pocket cards as phone images
 - `fonts/`, `img/`: typefaces and pictures, served from the site itself
-- `manifest.webmanifest`, `sw.js`: let phones add it to the home screen and open it offline. In My details, counsellors can check the offline copy and save the handbook and forms for use without internet.
+- `manifest.webmanifest`, `sw.js`: let phones add it to the home screen and open it offline. In My details, counsellors can check the offline copy and save the handbook and forms for use without internet. The film and the cards are never saved offline: they always come from the website.
 
 ## Before you rely on it
 

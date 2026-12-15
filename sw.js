@@ -1,8 +1,9 @@
 /* Offline copy for Campus Care Connect. Pages come from the network first, so updated numbers and protocols arrive
    whenever you're online; the saved copy is used only offline. Caches are named after this copy's web address, so two
-   copies on one site never touch each other, and only this copy's own older caches are removed. */
+   copies on one site never touch each other, and only this copy's own older caches are removed. The film and the
+   cards are never cached: they always come straight from the network. */
 var NS = 'ccc-' + new URL(self.registration.scope).pathname + '-';
-var V = NS + 'c8c4304311';
+var V = NS + 'b2e3b067f4';
 var FILES = [
  "./",
  "index.html",
@@ -35,11 +36,13 @@ self.addEventListener('fetch', function (e) {
   if (r.method !== 'GET' || r.headers.has('range')) return;
   var u = new URL(r.url);
   if (u.origin !== self.location.origin) return;
-  if (r.mode === 'navigate' || /\/(index\.html)?$/.test(u.pathname)) {
+  if (/\/(film|cards)\//.test(u.pathname)) return;
+  var shell = /\/(index\.html)?$/.test(u.pathname);
+  if (shell || r.mode === 'navigate') {
     e.respondWith(fetch(r).then(function (res) {
-      if (res.status === 200) put(e, './', res.clone());
+      if (res.status === 200 && shell) put(e, './', res.clone());
       return res;
-    }).catch(function () { return hit('./').then(function (h) { return h || hit(r); }); }));
+    }).catch(function () { return shell ? hit('./').then(function (h) { return h || hit(r); }) : hit(r).then(function (h) { return h || Response.error(); }); }));
     return;
   }
   e.respondWith(hit(r).then(function (h) {

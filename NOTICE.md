@@ -13,7 +13,8 @@ Different parts of this package come with different terms. Items marked *to be c
 | Screening measures (PHQ-9, GAD-7, C-SSRS, AUDIT, CRAFFT, ASSIST, SCOFF, DASS-21, Copenhagen Burnout Inventory) | Each keeps its owner's terms. Most are free for clinical use, but copying, translating or building one into an app can need permission. Check each owner's terms; the handbook's screening tools page says where to get them. |
 | Illustrations (handbook cover and part openers) | Made with an AI image generator for the department. Rights: *to be confirmed* under the generator's terms. |
 | St. John's name and emblem | Institutional branding of St. John's Medical College. Any other use needs the institution's permission. |
-| Two Chairs (the launch film) | Drawn and animated for the department; the background music was generated for the film, with no recorded or licensed music. Distribution terms: *to be confirmed*. |
+| Two chairs (the launch film) and the Five conversations cards | Drawn and animated for the department; the background music was generated for the film, with no recorded or licensed music. You may share the film and the cards unchanged, for non-commercial awareness and education, on the same terms as the handbook. Any other use: *to be confirmed*. |
+| Pocket card images (`cards/Pocket card 1.png`, `cards/Pocket card 2.png`) | Pages 8 and 9 of the handbook, on the same terms as the handbook. |
 
 Claude, an AI model made by Anthropic, helped organise and draft the handbook, write the website's code and make the film. The authors chose the content and are responsible for it.
 
